@@ -27,16 +27,16 @@ function splitHeroTitle(title: string): [string, string | null] {
 import { PhaseRail } from "./phase-rail";
 
 const whyCardImages = [
-  "/images/cards/sotori.webp",
-  "/images/cards/vodenje.webp",
-  "/images/cards/mobilizacija.webp",
+  "/images/cards/sotori-bright.webp",
+  "/images/cards/vodenje-bright.webp",
+  "/images/cards/mobilizacija-bright.webp",
 ] as const;
 
 const referenceImages = [
-  "/images/cards/stahlbau.webp",
-  "/images/cards/hvac.webp",
-  "/images/cards/transportni-sistemi.webp",
-  "/images/cards/remont.webp",
+  "/images/cards/stahlbau-bright.webp",
+  "/images/cards/hvac-bright.webp",
+  "/images/cards/transportni-sistemi-bright.webp",
+  "/images/cards/remont-bright.webp",
 ] as const;
 
 export function HomePageView({ content }: { content: SiteContent }) {
@@ -285,13 +285,13 @@ function EngineeringSection({ content }: { content: SiteContent }) {
           <div className="absolute -left-4 top-10 hidden h-[calc(100%-5rem)] w-px gold-hairline lg:block" />
           <div className="relative h-full min-h-[420px] overflow-hidden rounded-sm border border-white/10">
             <Image
-              src="/images/cards/stahlbau.webp"
+              src="/images/cards/stahlbau-bright.webp"
               alt="Large-scale steel construction site at night"
               fill
               className="object-cover object-left transition-transform duration-700 hover:scale-[1.025]"
               sizes="(min-width: 1024px) 44vw, 100vw"
             />
-            <div className="absolute inset-0 bg-linear-to-t from-graphite/85 via-transparent to-graphite/20" />
+            <div className="absolute inset-0 bg-linear-to-t from-graphite/70 via-graphite/5 to-transparent" />
             <div className="absolute bottom-0 left-0 p-8">
               <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-gold">
                 {content.home.workflowTitle}
@@ -369,11 +369,11 @@ function FabricationSection({ content }: { content: SiteContent }) {
 function InstallationSection({ content }: { content: SiteContent }) {
   return (
     <div className="mx-auto max-w-[88rem] px-5 pt-14 sm:px-8 lg:px-12">
-      <div className="reveal-stagger grid gap-4 lg:grid-cols-3">
+      <div className="reveal-stagger scrollbar-hidden -mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 sm:-mx-8 sm:px-8 lg:mx-0 lg:grid lg:grid-cols-3 lg:overflow-visible lg:px-0">
         {content.home.why.map((card, index) => (
           <article
             key={card.title}
-            className="motion-card scroll-reveal group relative min-h-[480px] overflow-hidden rounded-sm border border-white/10 lg:[&:nth-child(2)]:translate-y-10"
+            className="motion-card scroll-reveal group relative min-h-[420px] w-[82vw] max-w-[26rem] shrink-0 snap-center overflow-hidden rounded-sm border border-white/10 lg:min-h-[480px] lg:w-auto lg:max-w-none lg:[&:nth-child(2)]:translate-y-10"
           >
             <Image
               src={whyCardImages[index % whyCardImages.length]}
@@ -382,7 +382,7 @@ function InstallationSection({ content }: { content: SiteContent }) {
               className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
               sizes="(min-width: 1024px) 33vw, 100vw"
             />
-            <div className="absolute inset-0 bg-linear-to-t from-graphite via-graphite/35 to-graphite/10" />
+            <div className="absolute inset-0 bg-linear-to-t from-graphite/85 via-graphite/15 to-transparent" />
             <div className="absolute inset-x-0 bottom-0 p-8">
               <p className="display-index text-sm font-bold text-gold">
                 {String(index + 1).padStart(2, "0")}
@@ -400,7 +400,7 @@ function InstallationSection({ content }: { content: SiteContent }) {
       <div className="grid gap-12 pb-8 pt-28 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 lg:pt-36">
         <div className="scroll-reveal relative min-h-[360px] overflow-hidden rounded-sm border border-white/10">
           <Image
-            src="/images/industrial-team.jpg"
+            src="/images/page-team-hero.webp"
             alt="Monting Plus assembly crews on a European industrial site"
             fill
             className="object-cover opacity-90"
@@ -436,11 +436,11 @@ function ReferencesSection({ content }: { content: SiteContent }) {
           {content.home.projectsIntro}
         </p>
       </div>
-      <div className="reveal-stagger mt-12 grid gap-4 lg:grid-cols-2">
+      <div className="reveal-stagger scrollbar-hidden -mx-5 mt-12 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 sm:-mx-8 sm:px-8 lg:mx-0 lg:grid lg:grid-cols-2 lg:overflow-visible lg:px-0">
         {content.home.projects.map((project, index) => (
           <article
             key={project.title}
-            className="motion-card scroll-reveal group overflow-hidden rounded-sm border border-white/10 transition-colors hover:border-gold/30"
+            className="motion-card scroll-reveal group w-[82vw] max-w-[26rem] shrink-0 snap-center overflow-hidden rounded-sm border border-white/10 transition-colors hover:border-gold/30 lg:w-auto lg:max-w-none"
           >
             <div className="relative h-52 overflow-hidden border-b border-white/10">
               <Image
@@ -450,7 +450,7 @@ function ReferencesSection({ content }: { content: SiteContent }) {
                 className="object-cover object-left transition-transform duration-700 group-hover:scale-[1.03]"
                 sizes="(min-width: 1024px) 44vw, 100vw"
               />
-              <div className="absolute inset-0 bg-linear-to-t from-graphite/70 to-graphite/10" />
+              <div className="absolute inset-0 bg-linear-to-t from-graphite/55 to-transparent" />
             </div>
             <div className="p-8">
               <p className="font-heading text-[11px] font-bold uppercase tracking-[0.26em] text-gold">

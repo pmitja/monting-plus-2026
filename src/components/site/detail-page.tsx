@@ -16,11 +16,11 @@ import {
 } from "./layout";
 
 const heroImages: Partial<Record<DetailPageKey, string>> = {
-  services: "/images/cards/industrijske-montaze.webp",
-  industries: "/images/cards/transportni-sistemi.webp",
-  projects: "/images/cards/stahlbau.webp",
-  certifications: "/images/cards/vodenje.webp",
-  contact: "/images/cards/sotori.webp",
+  services: "/images/page-services-hero.webp",
+  industries: "/images/page-industries-hero.webp",
+  projects: "/images/page-projects-hero.webp",
+  certifications: "/images/page-certifications-hero.webp",
+  contact: "/images/page-contact-hero.webp",
 };
 
 export function DetailPageView({

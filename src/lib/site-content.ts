@@ -187,7 +187,7 @@ const content: Record<Locale, SiteContent> = {
         "25 monterjev in varilcev",
         "2 vodji ekip",
         "1 senior foreman",
-        "EN 1090 EXC4",
+        "Certifikat za reševalca",
         "SCC",
         "Nemčija, Avstrija, Belgija, Švedska",
       ],
@@ -265,7 +265,7 @@ const content: Record<Locale, SiteContent> = {
       certificationsIntro:
         "Dokumentacija je pripravljena za projekte v Nemčiji, Avstriji, Beneluksu in širše.",
       certifications: [
-        "EN 1090 EXC4",
+        "Certifikat za reševalca",
         "SCC",
         "Certifikati varilcev (DIN EN ISO 9606-1)",
         "OZO za delo na višini",
@@ -517,7 +517,7 @@ function makeHome(locale: Exclude<Locale, "sl">): SiteContent["home"] {
         "25 Monteure und Schweißer",
         "2 Teamleiter",
         "1 Senior Foreman",
-        "EN 1090 EXC4",
+        "Rettungssanitäter-Zertifikat",
         "SCC zertifiziert",
         "Deutschland, Österreich, Belgien, Schweden",
       ],
@@ -595,7 +595,7 @@ function makeHome(locale: Exclude<Locale, "sl">): SiteContent["home"] {
       certificationsIntro:
         "Dokumentation für Projekte in Deutschland, Österreich, Benelux und weiteren europäischen Märkten.",
       certifications: [
-        "EN 1090 EXC4",
+        "Rettungssanitäter-Zertifikat",
         "SCC",
         "Schweißerzertifikate (DIN EN ISO 9606-1)",
         "PSAgA",
@@ -678,7 +678,7 @@ function makeHome(locale: Exclude<Locale, "sl">): SiteContent["home"] {
         "25 montera i zavarivača",
         "2 vođe ekipa",
         "1 senior foreman",
-        "EN 1090 EXC4",
+        "Sertifikat za spasioca",
         "SCC sertifikat",
         "Nemačka, Austrija, Belgija, Švedska",
       ],
@@ -751,7 +751,7 @@ function makeHome(locale: Exclude<Locale, "sl">): SiteContent["home"] {
       certificationsIntro:
         "Dokumentacija za projekte u Nemačkoj, Austriji, Beneluksu i na drugim evropskim tržištima.",
       certifications: [
-        "EN 1090 EXC4",
+        "Sertifikat za spasioca",
         "SCC",
         "Sertifikati zavarivača (DIN EN ISO 9606-1)",
         "LZO za zaštitu od pada",
@@ -819,7 +819,7 @@ function makeHome(locale: Exclude<Locale, "sl">): SiteContent["home"] {
       "25 fitters & welders",
       "2 team leaders",
       "1 senior foreman",
-      "EN 1090 EXC4",
+      "Rescuer certificate",
       "SCC certified",
       "Germany, Austria, Belgium, Sweden",
     ],
@@ -897,7 +897,7 @@ function makeHome(locale: Exclude<Locale, "sl">): SiteContent["home"] {
     certificationsIntro:
       "Documentation prepared for projects in Germany, Austria, Benelux and wider European markets.",
     certifications: [
-      "EN 1090 EXC4",
+      "Rescuer certificate",
       "SCC",
       "Welder certificates (DIN EN ISO 9606-1)",
       "PPE against falls",
@@ -1406,7 +1406,7 @@ function makePageHome(locale: Locale): SiteContent["home"] {
       },
     ],
     certifications: [
-      "EN 1090 EXC4",
+      "Certifikat za reševalca",
       "SCC",
       "Certifikati varilcev (DIN EN ISO 9606-1)",
       "OZO za delo na višini",

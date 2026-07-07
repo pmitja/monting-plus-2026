@@ -163,6 +163,15 @@
 }
 
 @layer utilities {
+  /* Mobile card swipers scroll horizontally without a visible scrollbar */
+  .scrollbar-hidden {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .scrollbar-hidden::-webkit-scrollbar {
+    display: none;
+  }
+
   /* Metallic gold gradient for display type */
   .text-gradient-gold {
     background: linear-gradient(

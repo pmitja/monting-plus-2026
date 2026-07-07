@@ -21,12 +21,12 @@ type ShellProps = {
 };
 
 const serviceCardImages = [
-  "/images/cards/industrijske-montaze.webp",
-  "/images/cards/remont.webp",
-  "/images/cards/hvac.webp",
-  "/images/cards/transportni-sistemi.webp",
-  "/images/cards/stahlbau.webp",
-  "/images/cards/sotori.webp",
+  "/images/cards/industrijske-montaze-bright.webp",
+  "/images/cards/remont-bright.webp",
+  "/images/cards/hvac-bright.webp",
+  "/images/cards/transportni-sistemi-bright.webp",
+  "/images/cards/stahlbau-bright.webp",
+  "/images/cards/sotori-bright.webp",
 ] as const;
 
 export function SiteShell({ children, content, dark = true }: ShellProps) {
@@ -124,7 +124,7 @@ export function SiteFooter({ content }: { content: SiteContent }) {
           </FooterGroup>
 
           <FooterGroup index={2} title={content.footer.certifications}>
-            <p>EN 1090 EXC4</p>
+            <p>Rescuer certificate</p>
             <p>SCC</p>
             <p>DIN EN ISO 9606-1</p>
             <Link href="/certifications">{content.footer.downloads}</Link>
@@ -150,7 +150,7 @@ export function SiteFooter({ content }: { content: SiteContent }) {
         <div className="flex flex-col gap-4 border-t border-white/[0.07] pt-8 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-xs text-white/35">{content.footer.copyright}</p>
           <p className="text-[10px] font-bold uppercase tracking-[0.28em] text-white/30">
-            EN 1090 EXC4 <span className="mx-2 text-gold/60">·</span> SCC
+            Rescuer certificate <span className="mx-2 text-gold/60">·</span> SCC
             <span className="mx-2 text-gold/60">·</span> ISO 9606-1
           </p>
         </div>
@@ -394,7 +394,8 @@ export function ServiceCardGrid({ cards }: { cards: Card[] }) {
             className="object-cover object-left transition duration-700 group-hover:scale-[1.03]"
             sizes="(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw"
           />
-          <div className="absolute inset-0 bg-linear-to-t from-graphite via-graphite/55 to-graphite/15" />
+          <div className="absolute inset-0 bg-[linear-gradient(105deg,oklch(0.135_0.005_260/0.78)_0%,oklch(0.135_0.005_260/0.54)_42%,oklch(0.135_0.005_260/0.2)_72%,oklch(0.135_0.005_260/0.42)_100%)] transition-opacity duration-500 group-hover:opacity-90" />
+          <div className="absolute inset-0 bg-linear-to-t from-graphite/95 via-graphite/42 to-graphite/16" />
 
           <div className="relative flex min-h-[430px] flex-col justify-between p-6 sm:p-7">
             <div className="flex items-start justify-between">

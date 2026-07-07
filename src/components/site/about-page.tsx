@@ -24,7 +24,7 @@ export function AboutPageView({ content }: { content: SiteContent }) {
         <section className="relative overflow-hidden">
           <div className="absolute inset-0" aria-hidden="true">
             <Image
-              src="/images/industrial-steel-structure.jpg"
+              src="/images/page-about-hero.webp"
               alt=""
               fill
               priority
@@ -124,7 +124,7 @@ export function AboutPageView({ content }: { content: SiteContent }) {
           <div className="mx-auto grid max-w-[88rem] items-center gap-10 px-5 sm:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:px-12">
             <div className="scroll-reveal relative min-h-[340px] overflow-hidden rounded-sm border border-white/10">
               <Image
-                src="/images/industrial-team.jpg"
+                src="/images/page-team-hero.webp"
                 alt="Monting Plus crews on site"
                 fill
                 className="object-cover opacity-90"

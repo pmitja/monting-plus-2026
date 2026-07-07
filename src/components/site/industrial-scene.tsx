@@ -105,7 +105,14 @@ export function IndustrialScene() {
 
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-    const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+    // WebGL can be unavailable (GPU blocklist, disabled acceleration, headless);
+    // the scene is decorative, so skip it instead of crashing the whole app.
+    let renderer: THREE.WebGLRenderer;
+    try {
+      renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+    } catch {
+      return;
+    }
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     renderer.setSize(window.innerWidth, window.innerHeight);
     mount.appendChild(renderer.domElement);
@@ -277,6 +284,9 @@ export function IndustrialScene() {
         }
       });
       renderer.dispose();
+      // Release the WebGL context immediately; dispose() alone leaves it to GC,
+      // and remounts (Fast Refresh, navigation) can exhaust the browser's context limit.
+      renderer.forceContextLoss();
       mount.removeChild(renderer.domElement);
     };
   }, []);

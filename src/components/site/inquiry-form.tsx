@@ -4,15 +4,10 @@ import { Button } from "@/components/ui/button";
 import { Field, FieldGroup, FieldLabel } from "@/components/ui/field";
 import { Form } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "@/components/ui/select";
 import type { SiteContent } from "@/lib/site-content";
 import { cn } from "@/lib/utils";
+
+import { FormSelect } from "./form-select";
 
 type InquiryFormProps = {
   content: SiteContent["form"];
@@ -99,21 +94,29 @@ export function InquiryForm({ content, compact = false, dark = false }: InquiryF
                 aria-hidden="true"
               />
               {key === "projectType" ? (
-                <Select name={key}>
-                  <SelectTrigger
-                    id={fieldId}
-                    className={cn("w-full text-base md:text-sm", inputClass)}
-                  >
-                    <SelectValue placeholder={content.fields[key]} />
-                  </SelectTrigger>
-                  <SelectContent>
-                    {content.projectTypes.map((item) => (
-                      <SelectItem key={item} value={item}>
-                        {item}
-                      </SelectItem>
-                    ))}
-                  </SelectContent>
-                </Select>
+                <FormSelect
+                  id={fieldId}
+                  name={key}
+                  options={content.projectTypes}
+                  placeholder={content.fields[key]}
+                  className={cn(
+                    "text-base md:text-sm",
+                    dark
+                      ? "data-[placeholder=true]:text-white/35"
+                      : "data-[placeholder=true]:text-slate-500",
+                    inputClass,
+                  )}
+                  menuClassName={
+                    dark
+                      ? "border-white/12 bg-anthracite shadow-xl shadow-black/50 ring-white/5"
+                      : "border-slate-200 bg-white text-slate-950 shadow-xl shadow-slate-950/15 ring-slate-950/5"
+                  }
+                  itemClassName={
+                    dark
+                      ? "text-white/78 focus:bg-white/10 focus:text-white"
+                      : "text-slate-700 hover:bg-slate-100 hover:text-slate-950 focus:bg-slate-100 focus:text-slate-950 aria-selected:bg-gold/15 aria-selected:text-slate-950"
+                  }
+                />
               ) : (
                 <Input
                   id={fieldId}

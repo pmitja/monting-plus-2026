@@ -5,17 +5,11 @@ import { Button } from "@/components/ui/button";
 import { Field, FieldGroup, FieldLabel } from "@/components/ui/field";
 import { Form } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
 import type { Locale } from "@/i18n/routing";
 import type { SiteContent } from "@/lib/site-content";
 
+import { FormSelect } from "./form-select";
 import {
   CardGrid,
   DisplayTitle,
@@ -108,7 +102,7 @@ export function TeamPageView({ content, locale }: TeamPageProps) {
         <section className="relative overflow-hidden">
           <div className="absolute inset-0" aria-hidden="true">
             <Image
-              src="/images/industrial-team.jpg"
+              src="/images/page-team-hero.webp"
               alt=""
               fill
               priority
@@ -222,18 +216,12 @@ function TeamRequestForm({
           <FieldLabel className={darkFieldLabel}>
             {copy.industry as string}
           </FieldLabel>
-          <Select name="industry">
-            <SelectTrigger className={`w-full ${darkInput}`}>
-              <SelectValue placeholder={copy.industry as string} />
-            </SelectTrigger>
-            <SelectContent>
-            {(copy.industries as string[]).map((industry) => (
-              <SelectItem key={industry} value={industry}>
-                {industry}
-              </SelectItem>
-            ))}
-            </SelectContent>
-          </Select>
+          <FormSelect
+            name="industry"
+            options={copy.industries as string[]}
+            placeholder={copy.industry as string}
+            className={darkInput}
+          />
         </Field>
         <Field>
           <FieldLabel className={darkFieldLabel}>
@@ -250,18 +238,12 @@ function TeamRequestForm({
           <FieldLabel className={darkFieldLabel}>
             {copy.duration as string}
           </FieldLabel>
-          <Select name="duration">
-            <SelectTrigger className={`w-full ${darkInput}`}>
-              <SelectValue placeholder={copy.duration as string} />
-            </SelectTrigger>
-            <SelectContent>
-            {(copy.durations as string[]).map((duration) => (
-              <SelectItem key={duration} value={duration}>
-                {duration}
-              </SelectItem>
-            ))}
-            </SelectContent>
-          </Select>
+          <FormSelect
+            name="duration"
+            options={copy.durations as string[]}
+            placeholder={copy.duration as string}
+            className={darkInput}
+          />
         </Field>
         <Field className="sm:col-span-2">
           <FieldLabel className={darkFieldLabel}>
