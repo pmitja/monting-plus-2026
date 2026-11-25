@@ -12,6 +12,7 @@ const localeNames: Record<Locale, string> = {
   de: "Deutsch",
   en: "English",
   sr: "Srpski",
+  nl: "Nederlands",
 };
 
 function getLocaleCode(locale: Locale) {

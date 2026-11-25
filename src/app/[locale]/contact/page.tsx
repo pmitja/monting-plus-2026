@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 
-import { DetailPageView } from "@/components/site/detail-page";
+import { ContactPageV2 } from "@/components/v2/pages";
+import type { Locale } from "@/i18n/routing";
 import { getSiteContent } from "@/lib/site-content";
 
 type PageProps = Readonly<{ params: Promise<{ locale: string }> }>;
@@ -16,5 +17,5 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 export default async function ContactPage({ params }: PageProps) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <DetailPageView content={getSiteContent(locale)} pageKey="contact" />;
+  return <ContactPageV2 content={getSiteContent(locale)} locale={locale as Locale} />;
 }

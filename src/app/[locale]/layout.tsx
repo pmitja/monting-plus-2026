@@ -11,7 +11,7 @@ import "../globals.css";
 const archivo = Archivo({
   variable: "--font-archivo",
   subsets: ["latin", "latin-ext"],
-  weight: ["400", "500", "600", "700"],
+  axes: ["wdth"],
 });
 
 const saira = Saira({

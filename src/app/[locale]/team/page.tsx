@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 
-import { TeamPageView } from "@/components/site/team-page";
+import { TeamPageV2 } from "@/components/v2/pages";
 import type { Locale } from "@/i18n/routing";
 import { getSiteContent } from "@/lib/site-content";
 
@@ -17,5 +17,5 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 export default async function TeamPage({ params }: PageProps) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <TeamPageView content={getSiteContent(locale)} locale={locale as Locale} />;
+  return <TeamPageV2 content={getSiteContent(locale)} locale={locale as Locale} />;
 }

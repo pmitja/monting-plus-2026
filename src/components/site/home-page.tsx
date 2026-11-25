@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Check } from "lucide-react";
 
 import type { SiteContent } from "@/lib/site-content";
 
@@ -20,7 +21,7 @@ import {
  * sub-line per the brand direction. Works across all four locales.
  */
 function splitHeroTitle(title: string): [string, string | null] {
-  const match = title.match(/\s(für|for|za)\s/i);
+  const match = title.match(/\s(für|for|za|voor)\s/i);
   if (!match || match.index === undefined) return [title, null];
   return [title.slice(0, match.index), title.slice(match.index + 1)];
 }
@@ -56,6 +57,7 @@ export function HomePageView({ content }: { content: SiteContent }) {
           <PhaseMarker index={0} label={phases[0]} />
           <StatsBand stats={content.home.stats} />
           <PlanningStatement content={content} />
+          <ModelsSection content={content} />
         </section>
 
         {/* Phase 02 — Engineering: structure, leadership, blueprint logic */}
@@ -64,6 +66,7 @@ export function HomePageView({ content }: { content: SiteContent }) {
           <div className="relative">
             <PhaseMarker index={1} label={phases[1]} />
             <EngineeringSection content={content} />
+            <ProcessSection content={content} />
           </div>
         </section>
 
@@ -83,6 +86,7 @@ export function HomePageView({ content }: { content: SiteContent }) {
         {/* Phase 05 — Completion: certification, availability, handover */}
         <section data-phase="4" className="relative">
           <PhaseMarker index={4} label={phases[4]} />
+          <IncludedSection content={content} />
           <CompletionSection content={content} />
           <FinalSection content={content} />
         </section>
@@ -128,7 +132,7 @@ function Hero({ content }: { content: SiteContent }) {
 
       <div className="relative mx-auto flex min-h-svh max-w-[88rem] flex-col px-5 pb-16 pt-32 sm:px-8 lg:px-12">
         {/* Discipline index pinned under the header */}
-        <ul className="reveal-stagger flex flex-wrap gap-x-8 gap-y-2" aria-label="Disziplinen">
+        <ul className="reveal-stagger flex flex-wrap gap-x-8 gap-y-2" aria-label={content.home.disciplinesLabel}>
           {disciplines.map((discipline, i) => (
             <li
               key={discipline}
@@ -245,6 +249,52 @@ function PlanningStatement({ content }: { content: SiteContent }) {
   );
 }
 
+function ModelsSection({ content }: { content: SiteContent }) {
+  const [hourly, packageModel] = content.home.models;
+
+  return (
+    <div className="mx-auto max-w-[88rem] px-5 pb-28 sm:px-8 lg:px-12">
+      <div className="scroll-reveal max-w-3xl">
+        <Eyebrow>{content.home.modelsTitle}</Eyebrow>
+        <p className="mt-5 text-pretty text-lg leading-8 text-white/60">{content.home.modelsIntro}</p>
+      </div>
+      <div className="reveal-stagger mt-12 grid gap-4 lg:grid-cols-2">
+        {[hourly, packageModel].filter(Boolean).map((model, i) => (
+          <article
+            key={model.title}
+            className={
+              i === 0
+                ? "scroll-reveal flex flex-col rounded-sm border border-gold/35 bg-gold/[0.06] p-8 lg:p-10"
+                : "scroll-reveal flex flex-col rounded-sm border border-white/12 bg-anthracite/80 p-8 lg:p-10"
+            }
+          >
+            <span className="display-index text-sm font-bold text-gold">{i === 0 ? "A" : "B"}</span>
+            <h3 className="mt-5 text-3xl font-bold leading-tight text-white">{model.title}</h3>
+            <p className="mt-4 max-w-xl text-base leading-7 text-titanium/80">{model.text}</p>
+            {model.items ? (
+              <ul className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-6">
+                {model.items.map((item) => (
+                  <li key={item} className="flex items-center gap-3 text-[15px] font-semibold text-white/80">
+                    <span className="h-px w-5 bg-gold/70" aria-hidden="true" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+            <div className="mt-auto pt-10">
+              {i === 0 ? (
+                <GoldButton href="/contact">{content.home.primaryCta}</GoldButton>
+              ) : (
+                <GhostButton href="/contact">{content.home.primaryCta}</GhostButton>
+              )}
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 /* ------------------------------------------------------------------ */
 /* Phase 02 — Engineering                                               */
 /* ------------------------------------------------------------------ */
@@ -254,7 +304,7 @@ function EngineeringSection({ content }: { content: SiteContent }) {
     <div className="mx-auto max-w-[88rem] px-5 pb-32 pt-14 sm:px-8 lg:px-12">
       <div className="grid gap-14 lg:grid-cols-[1fr_1fr] lg:gap-20">
         <div className="scroll-reveal">
-          <Eyebrow>EPC / Main Contractors</Eyebrow>
+          <Eyebrow>{content.home.contractorEyebrow}</Eyebrow>
           <DisplayTitle className="mt-6">{content.home.contractorTitle}</DisplayTitle>
           <p className="mt-7 max-w-xl text-lg leading-8 text-white/60">
             {content.home.workflowText}
@@ -300,6 +350,28 @@ function EngineeringSection({ content }: { content: SiteContent }) {
           </div>
         </div>
       </div>
+    </div>
+  );
+}
+
+function ProcessSection({ content }: { content: SiteContent }) {
+  return (
+    <div className="mx-auto max-w-[88rem] px-5 pb-32 sm:px-8 lg:px-12">
+      <div className="scroll-reveal max-w-3xl">
+        <Eyebrow>{content.home.processTitle}</Eyebrow>
+        <p className="mt-5 text-lg leading-8 text-white/60">{content.home.processIntro}</p>
+      </div>
+      <ol className="reveal-stagger mt-12 grid gap-px overflow-hidden rounded-sm border border-white/10 bg-white/10 sm:grid-cols-2 lg:grid-cols-5">
+        {content.home.process.map((step, i) => (
+          <li key={step.title} className="scroll-reveal bg-graphite p-7">
+            <span className="display-index text-[2.4rem] font-semibold leading-none text-gold/70">
+              {String(i + 1).padStart(2, "0")}
+            </span>
+            <h3 className="mt-6 text-lg font-semibold text-white">{step.title}</h3>
+            <p className="mt-2 text-sm leading-6 text-white/55">{step.text}</p>
+          </li>
+        ))}
+      </ol>
     </div>
   );
 }
@@ -481,6 +553,25 @@ function ReferencesSection({ content }: { content: SiteContent }) {
 /* ------------------------------------------------------------------ */
 /* Phase 05 — Completion                                                */
 /* ------------------------------------------------------------------ */
+
+function IncludedSection({ content }: { content: SiteContent }) {
+  return (
+    <div className="mx-auto grid max-w-[88rem] gap-12 px-5 pb-24 pt-14 sm:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 lg:px-12">
+      <div className="scroll-reveal">
+        <Eyebrow>{content.home.includedTitle}</Eyebrow>
+        <p className="mt-5 text-pretty text-lg leading-8 text-white/60">{content.home.includedIntro}</p>
+      </div>
+      <ul className="reveal-stagger grid gap-px overflow-hidden rounded-sm border border-white/10 bg-white/10 sm:grid-cols-2">
+        {content.home.included.map((item) => (
+          <li key={item} className="scroll-reveal flex items-center gap-4 bg-graphite px-6 py-5 text-base font-semibold text-white/85">
+            <Check className="size-4 shrink-0 text-gold" aria-hidden="true" />
+            {item}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
 
 function CompletionSection({ content }: { content: SiteContent }) {
   return (
