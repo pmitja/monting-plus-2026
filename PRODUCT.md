@@ -8,7 +8,7 @@ web
 
 ## Users
 
-Primary buyers are main contractors and EPC companies in Germany, Austria and the Benelux. They need an assembly subcontractor for steel structures, conveyor systems or industrial plant on a site they run. A project manager or site manager evaluates the offer, mostly in German. They check proof (certificates, posting documents, insurance, references) and want to know how fast a crew can arrive. (Confirmed 2026-11-25.)
+Primary buyers are main contractors and EPC companies in Germany, Austria, Switzerland, Belgium and the Netherlands (the five countries the company works in, confirmed 2026-11-30; not Luxembourg). The company has also worked in Sweden before; mention it only as past work, in the countries FAQ. They need an assembly subcontractor for steel structures, conveyor systems or industrial plant on a site they run. A project manager or site manager evaluates the offer, mostly in German. They check proof (certificates, posting documents, insurance, references) and want to know how fast a crew can arrive. (Confirmed 2026-11-25.)
 
 ## Product Purpose
 
@@ -16,9 +16,9 @@ Monting Plus d.o.o. (Lenart, Slovenia) supplies its own assembly crews of fitter
 
 ## Positioning
 
-The crews are permanent and own-led, not agency workers. Each crew arrives with a German-speaking team leader, its own tools, and posting paperwork already done. Buyers choose between two models:
+The crews are permanent and own-led, not agency workers. Each crew arrives with a German-speaking team leader and posting paperwork already done. Buyers choose between two models:
 
-- **Crew on an hourly basis (Regie):** the crew works within the client's site organisation.
+- **Crew per project or long-term contract:** the crew works within the client's site organisation, engaged for a single project or under a long-term, multi-year contract. Never hourly billing or Regie (corrected 2026-11-30).
 - **Whole work package:** an agreed scope, deadline and lump-sum or unit price.
 
 Competitors in DE/AT/NL rarely show certificates, crew size or concrete references together.
@@ -33,12 +33,12 @@ Competitors in DE/AT/NL rarely show certificates, crew size or concrete referenc
 
 - **Crews:** 25 own fitters and welders, 2 team leaders, 1 senior foreman with 14 years of international experience.
 - **Capacity:** 4–6 people at short notice, up to 12 mid-term, full crews for shutdowns.
-- **Services:** steel structure assembly (EN 1090, EXC4), conveyor systems, industrial assembly, shutdowns and turnarounds, welding (DIN EN ISO 9606-1), HVAC and ventilation.
+- **Services:** steel structure assembly, conveyor systems, industrial assembly, event tent assembly, shutdowns and turnarounds, welding (DIN EN ISO 9606-1), HVAC and ventilation.
 - **Confirmed true:**
   - A1 forms and posting registration for every deployment.
-  - Own tools and equipment.
+  - No own tools or equipment; these can be arranged by agreement (corrected 2026-11-30). Never claim crews bring their own tools.
   - Accommodation and travel organised by the company.
-  - Billing either hourly or as a lump-sum or unit price.
+  - Crews are engaged per project or under a long-term, multi-year contract; a whole work package is priced as a lump sum or unit price. No hourly billing.
 - **Not held:** VCA. The company holds SCC; never claim VCA.
 - **Languages:** the site runs in SL (default), DE, EN, SR and NL. It is built with Next.js 16 and next-intl.
 - **Legal (posting to DE):** pitch crew provision as Werkvertrag or subcontracting, never as Arbeitnehmerüberlassung.
@@ -58,7 +58,7 @@ Competitors in DE/AT/NL rarely show certificates, crew size or concrete referenc
   - Industrial ventilation in Germany during a shutdown.
   - Airinotec, industrial ventilation.
   - Binderholz, wood processing.
-- **Certificates and documents:** EN 1090 (EXC4), SCC, welder certificates (ISO 9606-1), rescuer certificate, PPE for work at height, insurance certificate, tax exemption certificate, A1 forms.
+- **Certificates and documents:** SCC (TÜV, SGU VAZ Dok. 018), welder certificates (EN ISO 9606-1, processes 111 and 136, TÜV Rheinland), work-at-height training, forklift, telehandler and aerial work platform licences (DGUV), rescuer certificate, PPE for work at height, insurance certificate, tax exemption certificate, A1 forms.
 - **Photographs:** there are no own site photographs yet. Every photograph on the site is a stand-in until the client supplies real ones, and must be listed as such.
 - **Never fabricate:** testimonials, client logos, project durations or figures beyond the above.
 
@@ -66,5 +66,5 @@ Competitors in DE/AT/NL rarely show certificates, crew size or concrete referenc
 
 1. **Proof before promise.** Show certificates, numbers and named references early.
 2. **Two clear ways in.** Every inquiry path asks crew or work package first.
-3. **Remove the buyer's admin risk.** Say plainly what is settled before arrival: paperwork, tools, accommodation, leadership.
+3. **Remove the buyer's admin risk.** Say plainly what is settled before arrival: paperwork, accommodation, leadership, and tools or equipment by agreement.
 4. **Speak the buyer's market language.** Use German terms first, and keep every language equally complete.

@@ -5,7 +5,7 @@ export const sl: SiteCopy = {
   meta: {
     title: "Montažne ekipe za jeklene konstrukcije in industrijske montaže",
     description:
-      "Lastne ekipe monterjev in varilcev z vodjo, ki govori nemško, za jeklene konstrukcije, transportne sisteme in remonte v Nemčiji, Avstriji in Beneluksu.",
+      "Lastne ekipe monterjev in varilcev z vodjo, ki govori nemško, za jeklene konstrukcije, transportne sisteme in remonte v Nemčiji, Avstriji, Švici, Belgiji in na Nizozemskem.",
   },
   nav: {
     links: [
@@ -23,8 +23,8 @@ export const sl: SiteCopy = {
     crew: "Povprašajte za ekipo",
     pack: "Oddajte celoten paket",
     facts: [
-      { label: "Certifikati", lines: ["EN 1090 EXC4", "SCC", "DIN EN ISO 9606-1"] },
-      { label: "Delamo v", lines: ["Nemčiji, Avstriji", "Beneluksu"] },
+      { label: "Certifikati", lines: ["SCC", "DIN EN ISO 9606-1", "Delo na višini"] },
+      { label: "Delamo v", lines: ["DE · AT · CH", "BE · NL"] },
       { label: "Ekipa", lines: ["25 monterjev in varilcev", "4–6 ljudi takoj"] },
     ],
   },
@@ -32,21 +32,23 @@ export const sl: SiteCopy = {
     label: "Naša ekipa",
     lines: [
       "25 redno zaposlenih monterjev in varilcev, ki že leta delajo skupaj na gradbiščih.",
-      "Vsaka ekipa pride z vodjo, ki govori nemško, in z lastnim orodjem.",
+      "Vsaka ekipa pride z vodjo, ki govori nemško.",
     ],
   },
   areas: [
     {
       tag: "Jeklene konstrukcije in transportni sistemi",
-      text: "Montiramo jeklene konstrukcije do razreda EXC4 po EN 1090 in transportne sisteme od nosilne konstrukcije do poravnanega traku.",
+      title: "Od nosilne konstrukcije do poravnanega traku.",
+      text: "Montiramo jeklene konstrukcije, transportne sisteme, industrijske prezračevalne sisteme in prireditvene šotore ter sodelujemo pri remontih.",
       cta: { href: "/services", label: "Oglejte si storitve" },
-      items: ["Montaža jeklenih konstrukcij", "Transportni sistemi", "Industrijske montaže in naprave"],
+      items: ["Montaža jeklenih konstrukcij", "Transportni sistemi", "Industrijske montaže in naprave", "Industrijski prezračevalni sistemi", "Montaža prireditvenih šotorov"],
     },
     {
       tag: "Remonti in varjenje",
-      text: "Za remonte pripeljemo cele ekipe, poleg tega atestirane varilce po DIN EN ISO 9606-1 in monterje prezračevanja.",
+      title: "Cele ekipe za remonte.",
+      text: "Zagotovimo tudi atestirane varilce po DIN EN ISO 9606-1 in monterje prezračevanja.",
       cta: { href: "/projects", label: "Oglejte si reference" },
-      items: ["Remonti in zaustavitve", "Varjenje po ISO 9606-1", "Prezračevanje in klimatizacija"],
+      items: ["Remonti in zaustavitve", "Varjenje po ISO 9606-1"],
     },
   ],
   refs: {
@@ -88,10 +90,10 @@ export const sl: SiteCopy = {
   models: [
     {
       label: "Znotraj vaše organizacije gradbišča",
-      title: "Ekipa po urah",
-      text: "Ekipa dela po vaših načrtih in terminskem planu, vaše vodstvo gradbišča določa naloge. Obračunamo opravljene ure (režija).",
+      title: "Ekipa za projekt",
+      text: "Ekipa dela po vaših načrtih in terminskem planu, vaše vodstvo gradbišča določa naloge. Sodelujemo za posamezen projekt ali z dolgoročno, večletno pogodbo.",
       cta: "Povprašajte za ekipo",
-      items: ["4–6 ljudi takoj", "Do 12 ljudi srednjeročno", "Lasten vodja ekipe", "Obračun po urah", "Cele ekipe za remonte"],
+      items: ["4–6 ljudi takoj", "Do 12 ljudi srednjeročno", "Lasten vodja ekipe", "Po projektu ali večletna pogodba", "Cele ekipe za remonte"],
     },
     {
       label: "Dogovorjen obseg, rok in cena",
@@ -108,7 +110,7 @@ export const sl: SiteCopy = {
       { title: "Velikost ekipe", text: "4–6 ljudi takoj, do 12 srednjeročno, za remonte cele ekipe.", icon: "crew" },
       { title: "Vodenje", text: "Vsaka ekipa ima vodjo, ki govori nemško. Vodja gradbišča ima 14 let dela v tujini.", icon: "lead" },
       { title: "Napotitev", text: "Obrazci A1 in prijava napotitve v državi dela, urejeni pred odhodom.", icon: "papers" },
-      { title: "Orodje", text: "Ekipa pride z lastnim orodjem in opremo.", icon: "tools" },
+      { title: "Orodje in oprema", text: "Orodje in opremo lahko uredimo po dogovoru.", icon: "tools" },
       { title: "Nastanitev in prevoz", text: "Nastanitev in prevoz ekipe organiziramo mi.", icon: "travel" },
     ],
   },
@@ -130,19 +132,19 @@ export const sl: SiteCopy = {
       },
       {
         q: "Kako obračunate delo?",
-        a: "Po opravljenih urah (režija) ali kot pavšal oziroma ceno na enoto za dogovorjen paket del.",
+        a: "Ekipo najamete za posamezen projekt ali z dolgoročno, večletno pogodbo. Za celoten paket del se dogovorimo za pavšal ali ceno na enoto.",
       },
       {
         q: "Ali ekipa pripelje orodje in ima nastanitev?",
-        a: "Ekipa pride z lastnim orodjem in opremo. Nastanitev in prevoz organiziramo mi.",
+        a: "Ekipa nima lastnega orodja in opreme, lahko pa ju uredimo po dogovoru. Nastanitev in prevoz organiziramo mi.",
       },
       {
         q: "Ali imate VCA?",
-        a: "Ne. Imamo SCC, EN 1090 EXC4 in preizkuse varilcev po DIN EN ISO 9606-1.",
+        a: "Ne. Imamo SCC, preizkuse varilcev po DIN EN ISO 9606-1 pri TÜV Rheinland, usposabljanje za delo na višini ter izpite za viličar, teleskopski viličar in dvižne ploščadi.",
       },
       {
         q: "V katerih državah delate?",
-        a: "Doslej v Nemčiji, Avstriji, Belgiji in na Švedskem. Sedež imamo v Lenartu v Slovenskih goricah.",
+        a: "V Nemčiji, Avstriji, Švici, Belgiji in na Nizozemskem. Delali smo že tudi na Švedskem. Sedež imamo v Lenartu v Slovenskih goricah.",
       },
       {
         q: "Kako hitro dobimo ponudbo?",
@@ -171,7 +173,7 @@ export const sl: SiteCopy = {
       model: "Model",
       scope: "Obseg del",
     },
-    models: ["Ekipa po urah", "Celoten paket del"],
+    models: ["Ekipa za projekt", "Celoten paket del"],
     consent: "Strinjam se, da Monting Plus hrani moje podatke za obdelavo povpraševanja.",
     submit: "Pošljite povpraševanje",
   },
@@ -192,8 +194,8 @@ export const sl: SiteCopy = {
       items: [
         {
           title: "Montaža jeklenih konstrukcij",
-          text: "Težke jeklene konstrukcije, hale, platforme in nosilne konstrukcije po EN 1090, do razreda izvedbe EXC4.",
-          points: ["EN 1090 EXC4", "Vijačenje in varjenje", "Platforme, stopnice, ograje"],
+          text: "Težke jeklene konstrukcije, hale, platforme in nosilne konstrukcije.",
+          points: ["Hale in nosilne konstrukcije", "Vijačenje in varjenje", "Platforme, stopnice, ograje"],
         },
         {
           title: "Transportni sistemi",
@@ -234,12 +236,12 @@ export const sl: SiteCopy = {
       title: "Montažno podjetje iz Slovenije z lastnimi ekipami za gradbišča po Evropi",
       text: "Sedež imamo v Lenartu v Slovenskih goricah. Na gradbišča v tujini pošiljamo lastne monterje in varilce, ki jih vodi naš vodja.",
       statement:
-        "Nismo agencija za posredovanje delavcev. Na gradbišče pridemo kot organizirana ekipa, z vodjo, orodjem in odgovornostjo za svoj del.",
+        "Nismo agencija za posredovanje delavcev. Na gradbišče pridemo kot organizirana ekipa, z vodjo in odgovornostjo za svoj del.",
       facts: [
         { value: "25", label: "Redno zaposlenih monterjev in varilcev" },
         { value: "14 let", label: "Dela v tujini ima naš vodja gradbišča" },
         { value: "650 t", label: "Jeklene konstrukcije na enem projektu" },
-        { value: "4 države", label: "Nemčija, Avstrija, Belgija, Švedska" },
+        { value: "5 držav", label: "Nemčija, Avstrija, Švica, Belgija, Nizozemska" },
       ],
       teamTag: "Ekipa",
       teamTitle: "Ljudje, ki pridejo na vaše gradbišče",

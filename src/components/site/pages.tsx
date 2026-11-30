@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowRight, Construction, Factory, Fan, Flame, MoveHorizontal, Timer } from "lucide-react";
+import { ArrowRight, Construction, Factory, Fan, Flame, MoveHorizontal, Tent, Timer } from "lucide-react";
 
 import { Link } from "@/i18n/navigation";
 import type { SiteCopy } from "@/lib/content";
@@ -14,8 +14,8 @@ const fieldPhotos = [
 
 const areaPhotos = [site("steel"), site("welding")];
 const areaIcons = [
-  [Construction, MoveHorizontal, Factory],
-  [Timer, Flame, Fan],
+  [Construction, MoveHorizontal, Factory, Fan, Tent],
+  [Timer, Flame],
 ];
 const refPhotos = ["ref-cement", "ref-shutdown", "ref-ventilation", "ref-wood"].map(site);
 const servicePhotos = ["steel", "conveyor", "installation", "shutdown", "welding", "hvac"].map(site);
@@ -79,6 +79,7 @@ export function HomePage({ copy }: { copy: SiteCopy }) {
             id={`area-${i}`}
             image={areaPhotos[i]}
             title={area.tag}
+            heading={area.title}
             text={area.text}
             items={area.items}
             icons={areaIcons[i]}

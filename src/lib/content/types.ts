@@ -34,6 +34,7 @@ export type SiteCopy = {
   field: { label: string; lines: [string, string] };
   areas: {
     tag: string;
+    title: string;
     text: string;
     cta: Link;
     items: string[];

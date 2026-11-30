@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Space+Mono:wght@400;700&display=block");
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink: #0b0b0c;
+  --ink-2: #1b1c1e;
+  --paper: #ffffff;
+  --muted: #5f6166;
+  --line: #e4e4e6;
+  --fill: #f2f2f3;
+  --dark-line: rgb(255 255 255 / 0.16);
+  --sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --mono: "Space Mono", ui-monospace, monospace;
+  --edge: 44px;
+}
+
+html, body { width: 1080px; height: 1350px; overflow: hidden; }
+
+body {
+  font-family: var(--sans);
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.ad {
+  position: relative;
+  width: 1080px;
+  height: 1350px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Rails: the two vertical content edges, as on the site */
+.ad::before {
+  content: "";
+  position: absolute;
+  inset: 0 var(--edge);
+  border-inline: 1px solid var(--line);
+  pointer-events: none;
+  z-index: 3;
+}
+.dark.ad::before { border-color: var(--dark-line); }
+
+.row { position: relative; border-top: 1px solid var(--line); }
+.dark .row { border-color: var(--dark-line); }
+.row:first-child { border-top: 0; }
+
+/* Crosses where a row line meets a rail */
+.x::before, .x::after {
+  content: "";
+  position: absolute;
+  top: -6px;
+  z-index: 4;
+  width: 11px;
+  height: 11px;
+  background:
+    linear-gradient(currentColor, currentColor) center / 1px 100% no-repeat,
+    linear-gradient(currentColor, currentColor) center / 100% 1px no-repeat;
+  color: #9a9ca1;
+}
+.x::before { left: calc(var(--edge) - 6px); }
+.x::after { right: calc(var(--edge) - 6px); }
+.dark .x::before, .dark .x::after { color: rgb(255 255 255 / 0.55); }
+
+.in { margin-inline: var(--edge); padding-inline: 36px; }
+
+.mono {
+  font-family: var(--mono);
+  font-size: 15px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--mono);
+  font-size: 15px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.tag::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  background: currentColor;
+}
+
+/* Brand bar */
+.brand {
+  height: 112px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand .id { display: flex; align-items: center; gap: 16px; }
+.brand img { height: 50px; width: auto; }
+.brand .name { font-weight: 700; font-size: 22px; letter-spacing: -0.01em; line-height: 1.1; }
+.brand .sub { font-family: var(--mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-top: 5px; }
+.dark .brand .sub { color: rgb(255 255 255 / 0.6); }
+
+.photo { margin-inline: var(--edge); overflow: hidden; }
+.photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+h1 {
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 0.98;
+}
+
+.lead { font-size: 23px; line-height: 1.4; color: var(--muted); letter-spacing: -0.005em; }
+.dark .lead { color: rgb(255 255 255 / 0.68); }
+
+/* Fact grid */
+.facts { display: grid; margin-inline: var(--edge); }
+.facts > div { padding: 24px 28px 26px; border-left: 1px solid var(--line); }
+.facts > div:first-child { border-left: 0; }
+.dark .facts > div { border-color: var(--dark-line); }
+.facts .n { font-family: var(--mono); font-size: 14px; color: var(--muted); letter-spacing: 0.04em; }
+.dark .facts .n { color: rgb(255 255 255 / 0.55); }
+.facts .t { font-size: 22px; font-weight: 600; letter-spacing: -0.015em; line-height: 1.2; margin-top: 12px; }
+
+/* Contact */
+.call { display: flex; align-items: stretch; margin-inline: var(--edge); }
+.call .phone { padding: 30px 36px; flex: 1; }
+.call .label { font-family: var(--mono); font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; }
+.call .num { font-size: 60px; font-weight: 600; letter-spacing: -0.035em; line-height: 1; margin-top: 12px; white-space: nowrap; }
+.call .links { display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 30px 36px; font-family: var(--mono); font-size: 17px; letter-spacing: 0.01em; }
+
+/* Rows that sit inside the rails already: crosses go on their own edges */
+.x:is(.photo, .facts, .call, .in)::before { left: -6px; }
+.x:is(.photo, .facts, .call, .in)::after { right: -6px; }
+.facts > div { padding-inline: 36px 24px; }
+.call .num { letter-spacing: -0.02em; }

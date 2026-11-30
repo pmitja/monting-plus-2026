@@ -5,7 +5,7 @@ export const nl: SiteCopy = {
   meta: {
     title: "Montageploegen voor staalbouw en industriële montage",
     description:
-      "Eigen ploegen monteurs en lassers met een Duitstalige voorman voor staalconstructies, transportsystemen en stops in Duitsland, Oostenrijk en de Benelux.",
+      "Eigen ploegen monteurs en lassers met een Duitstalige voorman voor staalconstructies, transportsystemen en stops in Duitsland, Oostenrijk, Zwitserland, België en Nederland.",
   },
   nav: {
     links: [
@@ -23,8 +23,8 @@ export const nl: SiteCopy = {
     crew: "Ploeg aanvragen",
     pack: "Volledig werkpakket uitbesteden",
     facts: [
-      { label: "Certificaten", lines: ["EN 1090 EXC4", "SCC", "DIN EN ISO 9606-1"] },
-      { label: "Wij werken in", lines: ["Duitsland, Oostenrijk", "Benelux"] },
+      { label: "Certificaten", lines: ["SCC", "DIN EN ISO 9606-1", "Werken op hoogte"] },
+      { label: "Wij werken in", lines: ["DE · AT · CH", "BE · NL"] },
       { label: "Ploeg", lines: ["25 monteurs en lassers", "4–6 mensen direct"] },
     ],
   },
@@ -32,21 +32,23 @@ export const nl: SiteCopy = {
     label: "Onze ploeg",
     lines: [
       "25 monteurs en lassers in vaste dienst, die al jaren samen op bouwplaatsen werken.",
-      "Elke ploeg komt met een Duitstalige voorman en eigen gereedschap.",
+      "Elke ploeg komt met een Duitstalige voorman.",
     ],
   },
   areas: [
     {
       tag: "Staalconstructies en transportsystemen",
-      text: "Wij monteren staalconstructies tot EXC4 volgens EN 1090 en transportsystemen van de draagconstructie tot de uitgelijnde band.",
+      title: "Van draagconstructie tot uitgelijnde band.",
+      text: "Wij monteren staalconstructies, transportsystemen, industriële ventilatiesystemen en evenementententen, en werken mee aan stops.",
       cta: { href: "/services", label: "Bekijk onze diensten" },
-      items: ["Montage van staalconstructies", "Transportsystemen", "Industriële en installatiemontage"],
+      items: ["Montage van staalconstructies", "Transportsystemen", "Industriële en installatiemontage", "Industriële ventilatiesystemen", "Montage van evenementententen"],
     },
     {
       tag: "Stops en lassen",
-      text: "Voor stops leveren wij complete ploegen, daarnaast lassers gekwalificeerd volgens DIN EN ISO 9606-1 en monteurs voor ventilatie.",
+      title: "Complete ploegen voor stops.",
+      text: "Daarnaast leveren wij lassers gekwalificeerd volgens DIN EN ISO 9606-1 en monteurs voor ventilatie.",
       cta: { href: "/projects", label: "Bekijk referenties" },
-      items: ["Stops en revisies", "Lassen volgens ISO 9606-1", "Ventilatie en klimaattechniek"],
+      items: ["Stops en revisies", "Lassen volgens ISO 9606-1"],
     },
   ],
   refs: {
@@ -88,10 +90,10 @@ export const nl: SiteCopy = {
   models: [
     {
       label: "Binnen uw bouwplaatsorganisatie",
-      title: "Ploeg op uurbasis",
-      text: "De ploeg werkt volgens uw tekeningen en planning, uw bouwleiding bepaalt de taken. Wij factureren de gewerkte uren (regie).",
+      title: "Ploeg per project",
+      text: "De ploeg werkt volgens uw tekeningen en planning, uw bouwleiding bepaalt de taken. We werken per project of met een langlopend, meerjarig contract.",
       cta: "Ploeg aanvragen",
-      items: ["4–6 mensen direct", "Tot 12 op middellange termijn", "Eigen voorman", "Facturatie per uur", "Complete ploegen voor stops"],
+      items: ["4–6 mensen direct", "Tot 12 op middellange termijn", "Eigen voorman", "Per project of meerjarig contract", "Complete ploegen voor stops"],
     },
     {
       label: "Afgesproken omvang, termijn en prijs",
@@ -108,7 +110,7 @@ export const nl: SiteCopy = {
       { title: "Ploeggrootte", text: "4–6 mensen direct, tot 12 op middellange termijn, complete ploegen voor stops.", icon: "crew" },
       { title: "Leiding", text: "Elke ploeg heeft een Duitstalige voorman. Onze uitvoerder heeft 14 jaar ervaring in het buitenland.", icon: "lead" },
       { title: "Detachering", text: "A1-verklaringen en de detacheringsmelding in het land van uitvoering, geregeld voor vertrek.", icon: "papers" },
-      { title: "Gereedschap", text: "De ploeg komt met eigen gereedschap en uitrusting.", icon: "tools" },
+      { title: "Gereedschap en uitrusting", text: "Gereedschap en uitrusting kunnen wij in overleg regelen.", icon: "tools" },
       { title: "Huisvesting en reis", text: "Huisvesting en reis van de ploeg regelen wij.", icon: "travel" },
     ],
   },
@@ -130,19 +132,19 @@ export const nl: SiteCopy = {
       },
       {
         q: "Hoe factureert u?",
-        a: "Op basis van gewerkte uren (regie) of als vaste prijs of eenheidsprijs voor een afgesproken werkpakket.",
+        a: "Per project of op basis van een langlopend, meerjarig contract. Voor een volledig werkpakket spreken we een vaste prijs of eenheidsprijs af.",
       },
       {
         q: "Neemt de ploeg gereedschap mee en heeft zij huisvesting?",
-        a: "De ploeg komt met eigen gereedschap en uitrusting. Huisvesting en reis regelen wij.",
+        a: "De ploeg heeft geen eigen gereedschap en uitrusting, maar wij kunnen die in overleg regelen. Huisvesting en reis regelen wij.",
       },
       {
         q: "Heeft u VCA?",
-        a: "Nee. Wij hebben SCC, EN 1090 EXC4 en lassers gekwalificeerd volgens DIN EN ISO 9606-1.",
+        a: "Nee. Wij hebben SCC, lassers gekwalificeerd volgens DIN EN ISO 9606-1 door TÜV Rheinland, training voor werken op hoogte en bedieningsbewijzen voor heftrucks, verreikers en hoogwerkers.",
       },
       {
         q: "In welke landen werkt u?",
-        a: "Tot nu toe in Duitsland, Oostenrijk, België en Zweden. Ons hoofdkantoor is in Lenart, Slovenië.",
+        a: "In Duitsland, Oostenrijk, Zwitserland, België en Nederland. We hebben ook al in Zweden gewerkt. Ons hoofdkantoor is in Lenart, Slovenië.",
       },
       {
         q: "Hoe snel krijgen wij een offerte?",
@@ -171,7 +173,7 @@ export const nl: SiteCopy = {
       model: "Model",
       scope: "Omvang van het werk",
     },
-    models: ["Ploeg op uurbasis", "Volledig werkpakket"],
+    models: ["Ploeg per project", "Volledig werkpakket"],
     consent: "Ik ga ermee akkoord dat Monting Plus mijn gegevens bewaart om deze aanvraag te behandelen.",
     submit: "Aanvraag versturen",
   },
@@ -192,8 +194,8 @@ export const nl: SiteCopy = {
       items: [
         {
           title: "Montage van staalconstructies",
-          text: "Zware staalconstructies, hallen, bordessen en draagconstructies volgens EN 1090, tot uitvoeringsklasse EXC4.",
-          points: ["EN 1090 EXC4", "Bouten en lassen", "Bordessen, trappen, leuningen"],
+          text: "Zware staalconstructies, hallen, bordessen en draagconstructies.",
+          points: ["Hallen en draagconstructies", "Bouten en lassen", "Bordessen, trappen, leuningen"],
         },
         {
           title: "Transportsystemen",
@@ -234,12 +236,12 @@ export const nl: SiteCopy = {
       title: "Een montagebedrijf uit Slovenië met eigen ploegen voor bouwplaatsen in heel Europa",
       text: "Ons hoofdkantoor is in Lenart, Slovenië. Naar bouwplaatsen in het buitenland sturen wij eigen monteurs en lassers, geleid door onze eigen voorman.",
       statement:
-        "Wij zijn geen uitzendbureau. Wij komen als georganiseerde ploeg op de bouwplaats, met voorman, gereedschap en verantwoordelijkheid voor ons deel van het werk.",
+        "Wij zijn geen uitzendbureau. Wij komen als georganiseerde ploeg op de bouwplaats, met voorman en verantwoordelijkheid voor ons deel van het werk.",
       facts: [
         { value: "25", label: "Monteurs en lassers in vaste dienst" },
         { value: "14 jaar", label: "Buitenlandervaring van onze uitvoerder" },
         { value: "650 t", label: "Staalconstructie in één project" },
-        { value: "4 landen", label: "Duitsland, Oostenrijk, België, Zweden" },
+        { value: "5 landen", label: "Duitsland, Oostenrijk, Zwitserland, België, Nederland" },
       ],
       teamTag: "Ploeg",
       teamTitle: "De mensen die naar uw bouwplaats komen",

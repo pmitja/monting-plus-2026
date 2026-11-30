@@ -1,0 +1,32 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-11-30T10:05:29.229Z",
+        "reason": "project design system: src/components/site/grid.css sets Inter + Space Mono; user asked for ads in the site's new style"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "marketing/oglasi-2026-11/oglas-1.html"
+        ],
+        "createdAt": "2026-11-30T10:05:29.351Z",
+        "reason": "false positive: flagged brand row has 36px inset from the rail line in the rendered 1080x1350 PNG"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "marketing/oglasi-2026-11/oglas-2.html"
+        ],
+        "createdAt": "2026-11-30T10:05:29.476Z",
+        "reason": "false positive: flagged brand row has 36px inset from the rail line in the rendered 1080x1350 PNG"
+      }
+    ]
+  }
+}

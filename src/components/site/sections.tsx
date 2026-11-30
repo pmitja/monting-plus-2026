@@ -74,6 +74,7 @@ export function BandRow({
   icons,
   cta,
   titleAsTag,
+  heading,
 }: {
   id: string;
   image: string;
@@ -83,8 +84,9 @@ export function BandRow({
   items: string[];
   icons?: React.ComponentType<{ "aria-hidden"?: boolean }>[];
   cta?: { href: string; label: string };
-  /** Home page style: the title sits in the black tag and the text is the large line. */
+  /** Home page style: the title sits in the black tag, `heading` is the large line and the text sits under it. */
   titleAsTag?: boolean;
+  heading?: string;
 }) {
   return (
     <section id={id} className="rf-sec" aria-labelledby={`${id}-title`}>
@@ -96,10 +98,11 @@ export function BandRow({
           <div className="rf-pad rf-area">
             {titleAsTag ? (
               <>
-                <h2 id={`${id}-title`} className="rf-tag">
-                  {title}
+                <p className="rf-tag">{title}</p>
+                <h2 id={`${id}-title`} className="rf-lede">
+                  {heading}
                 </h2>
-                <p className="rf-lede">{text}</p>
+                <p className="rf-body mt-5 max-w-[46ch] text-[17px]">{text}</p>
               </>
             ) : (
               <>

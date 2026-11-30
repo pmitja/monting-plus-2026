@@ -5,7 +5,7 @@ export const de: SiteCopy = {
   meta: {
     title: "Montagekolonnen für Stahlbau und Industriemontage",
     description:
-      "Eigene Kolonnen aus Monteuren und Schweißern mit deutschsprachigem Vorarbeiter für Stahlbau, Fördertechnik und Revisionen in Deutschland, Österreich und Benelux.",
+      "Eigene Kolonnen aus Monteuren und Schweißern mit deutschsprachigem Vorarbeiter für Stahlbau, Fördertechnik und Revisionen in Deutschland, Österreich, der Schweiz, Belgien und den Niederlanden.",
   },
   nav: {
     links: [
@@ -23,8 +23,8 @@ export const de: SiteCopy = {
     crew: "Kolonne anfragen",
     pack: "Gewerk vergeben",
     facts: [
-      { label: "Zertifikate", lines: ["EN 1090 EXC4", "SCC", "DIN EN ISO 9606-1"] },
-      { label: "Einsatz in", lines: ["Deutschland, Österreich", "Benelux"] },
+      { label: "Zertifikate", lines: ["SCC", "DIN EN ISO 9606-1", "Arbeiten in der Höhe"] },
+      { label: "Einsatz in", lines: ["DE · AT · CH", "BE · NL"] },
       { label: "Team", lines: ["25 Monteure und Schweißer", "4–6 Personen sofort"] },
     ],
   },
@@ -32,21 +32,23 @@ export const de: SiteCopy = {
     label: "Unser Team",
     lines: [
       "25 fest angestellte Monteure und Schweißer, die seit Jahren gemeinsam auf Baustellen arbeiten.",
-      "Jede Kolonne kommt mit deutschsprachigem Vorarbeiter und eigenem Werkzeug.",
+      "Jede Kolonne kommt mit deutschsprachigem Vorarbeiter.",
     ],
   },
   areas: [
     {
       tag: "Stahlbau und Fördertechnik",
-      text: "Wir montieren Stahlkonstruktionen bis EXC4 nach EN 1090 und Förderanlagen von der Tragkonstruktion bis zum ausgerichteten Band.",
+      title: "Von der Tragkonstruktion bis zum ausgerichteten Band.",
+      text: "Wir montieren Stahlkonstruktionen, Förderanlagen, industrielle Lüftungsanlagen und Veranstaltungszelte und arbeiten bei Revisionen mit.",
       cta: { href: "/services", label: "Leistungen ansehen" },
-      items: ["Stahlbaumontage", "Fördertechnik", "Industrie- und Anlagenmontage"],
+      items: ["Stahlbaumontage", "Fördertechnik", "Industrie- und Anlagenmontage", "Industrielle Lüftungsanlagen", "Montage von Veranstaltungszelten"],
     },
     {
       tag: "Revisionen und Schweißen",
-      text: "Für Revisionen stellen wir komplette Kolonnen, dazu geprüfte Schweißer nach DIN EN ISO 9606-1 und Monteure für Lüftungstechnik.",
+      title: "Komplette Kolonnen für Revisionen.",
+      text: "Dazu stellen wir geprüfte Schweißer nach DIN EN ISO 9606-1 und Monteure für Lüftungstechnik.",
       cta: { href: "/projects", label: "Referenzen ansehen" },
-      items: ["Revisionen und Stillstände", "Schweißen nach ISO 9606-1", "Lüftungs- und Klimatechnik"],
+      items: ["Revisionen und Stillstände", "Schweißen nach ISO 9606-1"],
     },
   ],
   refs: {
@@ -88,10 +90,10 @@ export const de: SiteCopy = {
   models: [
     {
       label: "Innerhalb Ihrer Baustellenorganisation",
-      title: "Kolonne nach Stunden",
-      text: "Die Kolonne arbeitet nach Ihren Plänen und Ihrem Terminplan, Ihre Bauleitung gibt die Aufgaben vor. Abgerechnet werden die geleisteten Stunden (Regie).",
+      title: "Kolonne pro Projekt",
+      text: "Die Kolonne arbeitet nach Ihren Plänen und Ihrem Terminplan, Ihre Bauleitung gibt die Aufgaben vor. Wir arbeiten für ein einzelnes Projekt oder mit einem langfristigen, mehrjährigen Rahmenvertrag.",
       cta: "Kolonne anfragen",
-      items: ["4–6 Personen sofort", "Bis 12 Personen mittelfristig", "Eigener Vorarbeiter", "Abrechnung nach Stunden", "Komplette Teams für Revisionen"],
+      items: ["4–6 Personen sofort", "Bis 12 Personen mittelfristig", "Eigener Vorarbeiter", "Pro Projekt oder mehrjähriger Vertrag", "Komplette Teams für Revisionen"],
     },
     {
       label: "Vereinbarter Umfang, Termin und Preis",
@@ -108,7 +110,7 @@ export const de: SiteCopy = {
       { title: "Teamgröße", text: "4–6 Personen sofort, bis 12 mittelfristig, komplette Teams für Revisionen.", icon: "crew" },
       { title: "Führung", text: "Jede Kolonne hat einen deutschsprachigen Vorarbeiter. Unser Bauleiter hat 14 Jahre Auslandserfahrung.", icon: "lead" },
       { title: "Entsendung", text: "A1-Bescheinigungen und Entsendemeldung im Einsatzland, erledigt vor der Abreise.", icon: "papers" },
-      { title: "Werkzeug", text: "Die Kolonne kommt mit eigenem Werkzeug und eigener Ausrüstung.", icon: "tools" },
+      { title: "Werkzeug und Ausrüstung", text: "Werkzeug und Ausrüstung können wir nach Absprache bereitstellen.", icon: "tools" },
       { title: "Unterkunft und Anreise", text: "Unterkunft und Anreise der Kolonne organisieren wir.", icon: "travel" },
     ],
   },
@@ -130,19 +132,19 @@ export const de: SiteCopy = {
       },
       {
         q: "Wie rechnen Sie ab?",
-        a: "Nach geleisteten Stunden (Regie) oder pauschal bzw. nach Einheitspreis für ein vereinbartes Gewerk.",
+        a: "Pro Projekt oder über einen langfristigen, mehrjährigen Rahmenvertrag. Für ein komplettes Gewerk vereinbaren wir einen Pauschal- oder Einheitspreis.",
       },
       {
         q: "Bringt die Kolonne Werkzeug mit und hat sie eine Unterkunft?",
-        a: "Die Kolonne kommt mit eigenem Werkzeug und eigener Ausrüstung. Unterkunft und Anreise organisieren wir.",
+        a: "Die Kolonne hat kein eigenes Werkzeug und keine eigene Ausrüstung, beides können wir aber nach Absprache bereitstellen. Unterkunft und Anreise organisieren wir.",
       },
       {
         q: "Haben Sie VCA?",
-        a: "Nein. Wir haben SCC, EN 1090 EXC4 und Schweißerprüfungen nach DIN EN ISO 9606-1.",
+        a: "Nein. Wir haben SCC, Schweißerprüfungen nach DIN EN ISO 9606-1 bei TÜV Rheinland, Schulungen für Arbeiten in der Höhe sowie Stapler-, Teleskopstapler- und Hebebühnenscheine.",
       },
       {
         q: "In welchen Ländern arbeiten Sie?",
-        a: "Bisher in Deutschland, Österreich, Belgien und Schweden. Unser Sitz ist in Lenart, Slowenien.",
+        a: "In Deutschland, Österreich, der Schweiz, Belgien und den Niederlanden. Auch in Schweden haben wir bereits gearbeitet. Unser Sitz ist in Lenart, Slowenien.",
       },
       {
         q: "Wie schnell bekommen wir ein Angebot?",
@@ -171,7 +173,7 @@ export const de: SiteCopy = {
       model: "Modell",
       scope: "Leistungsumfang",
     },
-    models: ["Kolonne nach Stunden", "Komplettes Gewerk"],
+    models: ["Kolonne pro Projekt", "Komplettes Gewerk"],
     consent: "Ich bin einverstanden, dass Monting Plus meine Daten zur Bearbeitung der Anfrage speichert.",
     submit: "Anfrage senden",
   },
@@ -192,8 +194,8 @@ export const de: SiteCopy = {
       items: [
         {
           title: "Stahlbaumontage",
-          text: "Schwere Stahlkonstruktionen, Hallen, Bühnen und Tragkonstruktionen nach EN 1090, bis Ausführungsklasse EXC4.",
-          points: ["EN 1090 EXC4", "Schrauben und Schweißen", "Bühnen, Treppen, Geländer"],
+          text: "Schwere Stahlkonstruktionen, Hallen, Bühnen und Tragkonstruktionen.",
+          points: ["Hallen und Tragkonstruktionen", "Schrauben und Schweißen", "Bühnen, Treppen, Geländer"],
         },
         {
           title: "Fördertechnik",
@@ -234,12 +236,12 @@ export const de: SiteCopy = {
       title: "Montageunternehmen aus Slowenien mit eigenen Kolonnen für Baustellen in Europa",
       text: "Unser Sitz ist in Lenart, Slowenien. Auf Baustellen im Ausland schicken wir eigene Monteure und Schweißer, geführt von unserem Vorarbeiter.",
       statement:
-        "Wir sind keine Personalvermittlung. Wir kommen als organisierte Kolonne auf die Baustelle, mit Vorarbeiter, Werkzeug und Verantwortung für unser Gewerk.",
+        "Wir sind keine Personalvermittlung. Wir kommen als organisierte Kolonne auf die Baustelle, mit Vorarbeiter und Verantwortung für unser Gewerk.",
       facts: [
         { value: "25", label: "Fest angestellte Monteure und Schweißer" },
         { value: "14 Jahre", label: "Auslandserfahrung unseres Bauleiters" },
         { value: "650 t", label: "Stahlkonstruktion in einem Projekt" },
-        { value: "4 Länder", label: "Deutschland, Österreich, Belgien, Schweden" },
+        { value: "5 Länder", label: "Deutschland, Österreich, Schweiz, Belgien, Niederlande" },
       ],
       teamTag: "Team",
       teamTitle: "Die Leute, die auf Ihre Baustelle kommen",

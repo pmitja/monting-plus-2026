@@ -5,7 +5,7 @@ export const sr: SiteCopy = {
   meta: {
     title: "Montažni timovi za čelične konstrukcije i industrijske montaže",
     description:
-      "Sopstveni timovi montera i zavarivača sa poslovođom koji govori nemački, za čelične konstrukcije, transportne sisteme i remonte u Nemačkoj, Austriji i Beneluksu.",
+      "Sopstveni timovi montera i zavarivača sa poslovođom koji govori nemački, za čelične konstrukcije, transportne sisteme i remonte u Nemačkoj, Austriji, Švajcarskoj, Belgiji i Holandiji.",
   },
   nav: {
     links: [
@@ -23,8 +23,8 @@ export const sr: SiteCopy = {
     crew: "Zatražite tim",
     pack: "Predajte ceo paket radova",
     facts: [
-      { label: "Sertifikati", lines: ["EN 1090 EXC4", "SCC", "DIN EN ISO 9606-1"] },
-      { label: "Radimo u", lines: ["Nemačkoj, Austriji", "Beneluksu"] },
+      { label: "Sertifikati", lines: ["SCC", "DIN EN ISO 9606-1", "Rad na visini"] },
+      { label: "Radimo u", lines: ["DE · AT · CH", "BE · NL"] },
       { label: "Tim", lines: ["25 montera i zavarivača", "4–6 ljudi odmah"] },
     ],
   },
@@ -32,21 +32,23 @@ export const sr: SiteCopy = {
     label: "Naš tim",
     lines: [
       "25 stalno zaposlenih montera i zavarivača koji godinama rade zajedno na gradilištima.",
-      "Svaki tim dolazi sa poslovođom koji govori nemački i sa sopstvenim alatom.",
+      "Svaki tim dolazi sa poslovođom koji govori nemački.",
     ],
   },
   areas: [
     {
       tag: "Čelične konstrukcije i transportni sistemi",
-      text: "Montiramo čelične konstrukcije do klase EXC4 po EN 1090 i transportne sisteme od noseće konstrukcije do poravnate trake.",
+      title: "Od noseće konstrukcije do poravnate trake.",
+      text: "Montiramo čelične konstrukcije, transportne sisteme, industrijske ventilacione sisteme i šatore za događaje i radimo na remontima.",
       cta: { href: "/services", label: "Pogledajte usluge" },
-      items: ["Montaža čeličnih konstrukcija", "Transportni sistemi", "Industrijske montaže i postrojenja"],
+      items: ["Montaža čeličnih konstrukcija", "Transportni sistemi", "Industrijske montaže i postrojenja", "Industrijski ventilacioni sistemi", "Montaža šatora za događaje"],
     },
     {
       tag: "Remonti i zavarivanje",
-      text: "Za remonte dovodimo cele timove, a uz to atestirane zavarivače po DIN EN ISO 9606-1 i montere ventilacije.",
+      title: "Celi timovi za remonte.",
+      text: "Obezbeđujemo i atestirane zavarivače po DIN EN ISO 9606-1 i montere ventilacije.",
       cta: { href: "/projects", label: "Pogledajte reference" },
-      items: ["Remonti i zastoji", "Zavarivanje po ISO 9606-1", "Ventilacija i klimatizacija"],
+      items: ["Remonti i zastoji", "Zavarivanje po ISO 9606-1"],
     },
   ],
   refs: {
@@ -88,10 +90,10 @@ export const sr: SiteCopy = {
   models: [
     {
       label: "U okviru vaše organizacije gradilišta",
-      title: "Tim po satu",
-      text: "Tim radi po vašim planovima i terminskom planu, vaše rukovodstvo gradilišta određuje zadatke. Obračunavamo odrađene sate (režija).",
+      title: "Tim za projekat",
+      text: "Tim radi po vašim planovima i terminskom planu, vaše rukovodstvo gradilišta određuje zadatke. Radimo za pojedinačan projekat ili po dugoročnom, višegodišnjem ugovoru.",
       cta: "Zatražite tim",
-      items: ["4–6 ljudi odmah", "Do 12 ljudi srednjoročno", "Sopstveni poslovođa", "Obračun po satu", "Celi timovi za remonte"],
+      items: ["4–6 ljudi odmah", "Do 12 ljudi srednjoročno", "Sopstveni poslovođa", "Po projektu ili višegodišnji ugovor", "Celi timovi za remonte"],
     },
     {
       label: "Dogovoren obim, rok i cena",
@@ -108,7 +110,7 @@ export const sr: SiteCopy = {
       { title: "Veličina tima", text: "4–6 ljudi odmah, do 12 srednjoročno, za remonte celi timovi.", icon: "crew" },
       { title: "Rukovođenje", text: "Svaki tim ima poslovođu koji govori nemački. Šef gradilišta ima 14 godina rada u inostranstvu.", icon: "lead" },
       { title: "Upućivanje", text: "Obrasci A1 i prijava upućivanja u zemlji rada, uređeni pre polaska.", icon: "papers" },
-      { title: "Alat", text: "Tim dolazi sa sopstvenim alatom i opremom.", icon: "tools" },
+      { title: "Alat i oprema", text: "Alat i opremu možemo da obezbedimo po dogovoru.", icon: "tools" },
       { title: "Smeštaj i prevoz", text: "Smeštaj i prevoz tima organizujemo mi.", icon: "travel" },
     ],
   },
@@ -130,19 +132,19 @@ export const sr: SiteCopy = {
       },
       {
         q: "Kako obračunavate rad?",
-        a: "Po odrađenim satima (režija) ili kao paušal, odnosno jediničnu cenu za dogovoren paket radova.",
+        a: "Po projektu ili po dugoročnom, višegodišnjem ugovoru. Za ceo paket radova dogovaramo paušal ili jediničnu cenu.",
       },
       {
         q: "Da li tim donosi alat i ima smeštaj?",
-        a: "Tim dolazi sa sopstvenim alatom i opremom. Smeštaj i prevoz organizujemo mi.",
+        a: "Tim nema sopstveni alat i opremu, ali ih možemo obezbediti po dogovoru. Smeštaj i prevoz organizujemo mi.",
       },
       {
         q: "Da li imate VCA?",
-        a: "Ne. Imamo SCC, EN 1090 EXC4 i atestirane zavarivače po DIN EN ISO 9606-1.",
+        a: "Ne. Imamo SCC, zavarivače atestirane po DIN EN ISO 9606-1 kod TÜV Rheinland, obuku za rad na visini i dozvole za viljuškar, teleskopski viljuškar i radne platforme.",
       },
       {
         q: "U kojim zemljama radite?",
-        a: "Do sada u Nemačkoj, Austriji, Belgiji i Švedskoj. Sedište nam je u Lenartu u Sloveniji.",
+        a: "U Nemačkoj, Austriji, Švajcarskoj, Belgiji i Holandiji. Radili smo već i u Švedskoj. Sedište nam je u Lenartu u Sloveniji.",
       },
       {
         q: "Koliko brzo dobijamo ponudu?",
@@ -171,7 +173,7 @@ export const sr: SiteCopy = {
       model: "Model",
       scope: "Obim radova",
     },
-    models: ["Tim po satu", "Ceo paket radova"],
+    models: ["Tim za projekat", "Ceo paket radova"],
     consent: "Slažem se da Monting Plus čuva moje podatke radi obrade upita.",
     submit: "Pošaljite upit",
   },
@@ -192,8 +194,8 @@ export const sr: SiteCopy = {
       items: [
         {
           title: "Montaža čeličnih konstrukcija",
-          text: "Teške čelične konstrukcije, hale, platforme i noseće konstrukcije po EN 1090, do klase izvođenja EXC4.",
-          points: ["EN 1090 EXC4", "Vijčani spojevi i zavarivanje", "Platforme, stepeništa, ograde"],
+          text: "Teške čelične konstrukcije, hale, platforme i noseće konstrukcije.",
+          points: ["Hale i noseće konstrukcije", "Vijčani spojevi i zavarivanje", "Platforme, stepeništa, ograde"],
         },
         {
           title: "Transportni sistemi",
@@ -234,12 +236,12 @@ export const sr: SiteCopy = {
       title: "Montažna firma iz Slovenije sa sopstvenim timovima za gradilišta širom Evrope",
       text: "Sedište nam je u Lenartu u Sloveniji. Na gradilišta u inostranstvu šaljemo sopstvene montere i zavarivače, koje vodi naš poslovođa.",
       statement:
-        "Nismo agencija za ustupanje radnika. Na gradilište dolazimo kao organizovan tim, sa poslovođom, alatom i odgovornošću za svoj deo posla.",
+        "Nismo agencija za ustupanje radnika. Na gradilište dolazimo kao organizovan tim, sa poslovođom i odgovornošću za svoj deo posla.",
       facts: [
         { value: "25", label: "Stalno zaposlenih montera i zavarivača" },
         { value: "14 godina", label: "Rada u inostranstvu ima naš šef gradilišta" },
         { value: "650 t", label: "Čelične konstrukcije na jednom projektu" },
-        { value: "4 zemlje", label: "Nemačka, Austrija, Belgija, Švedska" },
+        { value: "5 zemalja", label: "Nemačka, Austrija, Švajcarska, Belgija, Holandija" },
       ],
       teamTag: "Tim",
       teamTitle: "Ljudi koji dolaze na vaše gradilište",

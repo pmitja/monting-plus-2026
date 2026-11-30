@@ -5,7 +5,7 @@ export const en: SiteCopy = {
   meta: {
     title: "Assembly crews for steel structures and industrial installation",
     description:
-      "Own crews of fitters and welders with a German-speaking foreman for steel structures, conveyor systems and shutdowns in Germany, Austria and Benelux.",
+      "Own crews of fitters and welders with a German-speaking foreman for steel structures, conveyor systems and shutdowns in Germany, Austria, Switzerland, Belgium and the Netherlands.",
   },
   nav: {
     links: [
@@ -23,8 +23,8 @@ export const en: SiteCopy = {
     crew: "Request a crew",
     pack: "Award a work package",
     facts: [
-      { label: "Certified", lines: ["EN 1090 EXC4", "SCC", "DIN EN ISO 9606-1"] },
-      { label: "We work in", lines: ["Germany, Austria", "Benelux"] },
+      { label: "Certified", lines: ["SCC", "DIN EN ISO 9606-1", "Work at height"] },
+      { label: "We work in", lines: ["DE · AT · CH", "BE · NL"] },
       { label: "Crew", lines: ["25 fitters and welders", "4–6 people now"] },
     ],
   },
@@ -32,21 +32,23 @@ export const en: SiteCopy = {
     label: "Our crew",
     lines: [
       "25 permanently employed fitters and welders who have worked together on sites for years.",
-      "Every crew arrives with a German-speaking foreman and its own tools.",
+      "Every crew arrives with a German-speaking foreman.",
     ],
   },
   areas: [
     {
       tag: "Steel structures and conveyor systems",
-      text: "We erect steel structures up to EXC4 under EN 1090 and conveyor systems from the supporting structure to the aligned belt.",
+      title: "From the supporting structure to the aligned belt.",
+      text: "We erect steel structures, conveyor systems, industrial ventilation systems and event tents, and work on plant shutdowns.",
       cta: { href: "/services", label: "See our services" },
-      items: ["Steel structure erection", "Conveyor systems", "Industrial and plant installation"],
+      items: ["Steel structure erection", "Conveyor systems", "Industrial and plant installation", "Industrial ventilation systems", "Event tent assembly"],
     },
     {
       tag: "Shutdowns and welding",
-      text: "For shutdowns we bring complete crews, plus welders qualified to DIN EN ISO 9606-1 and fitters for ventilation.",
+      title: "Complete crews for shutdowns.",
+      text: "We also provide welders qualified to DIN EN ISO 9606-1 and ventilation fitters.",
       cta: { href: "/projects", label: "See our projects" },
-      items: ["Shutdowns and turnarounds", "Welding to ISO 9606-1", "Ventilation and air conditioning"],
+      items: ["Shutdowns and turnarounds", "Welding to ISO 9606-1"],
     },
   ],
   refs: {
@@ -88,10 +90,10 @@ export const en: SiteCopy = {
   models: [
     {
       label: "Within your site organisation",
-      title: "Crew on hourly rates",
-      text: "The crew works to your drawings and schedule, and your site management sets the tasks. We bill the hours worked.",
+      title: "Crew per project",
+      text: "The crew works to your drawings and schedule, and your site management sets the tasks. We work on a single project or under a long-term, multi-year contract.",
       cta: "Request a crew",
-      items: ["4–6 people now", "Up to 12 in the medium term", "Own foreman", "Billed by the hour", "Complete crews for shutdowns"],
+      items: ["4–6 people now", "Up to 12 in the medium term", "Own foreman", "Per project or multi-year contract", "Complete crews for shutdowns"],
     },
     {
       label: "Agreed scope, deadline and price",
@@ -108,7 +110,7 @@ export const en: SiteCopy = {
       { title: "Crew size", text: "4–6 people now, up to 12 in the medium term, complete crews for shutdowns.", icon: "crew" },
       { title: "Leadership", text: "Every crew has a German-speaking foreman. Our site manager has 14 years of work abroad.", icon: "lead" },
       { title: "Posting", text: "A1 certificates and the posting notification in the country of work, done before departure.", icon: "papers" },
-      { title: "Tools", text: "The crew arrives with its own tools and equipment.", icon: "tools" },
+      { title: "Tools and equipment", text: "We can arrange tools and equipment by agreement.", icon: "tools" },
       { title: "Lodging and travel", text: "We arrange the crew's lodging and travel.", icon: "travel" },
     ],
   },
@@ -130,19 +132,19 @@ export const en: SiteCopy = {
       },
       {
         q: "How do you bill?",
-        a: "By the hours worked, or as a lump sum or unit price for an agreed work package.",
+        a: "Per project, or under a long-term, multi-year contract. For a complete work package we agree a lump sum or unit price.",
       },
       {
         q: "Does the crew bring tools and have lodging?",
-        a: "The crew arrives with its own tools and equipment. We arrange lodging and travel.",
+        a: "The crew does not bring its own tools or equipment, but we can arrange them by agreement. We arrange lodging and travel.",
       },
       {
         q: "Do you have VCA?",
-        a: "No. We hold SCC, EN 1090 EXC4 and welder qualifications to DIN EN ISO 9606-1.",
+        a: "No. We hold SCC, welder qualifications to DIN EN ISO 9606-1 from TÜV Rheinland, work-at-height training, and operator licences for forklifts, telehandlers and aerial work platforms.",
       },
       {
         q: "Which countries do you work in?",
-        a: "So far Germany, Austria, Belgium and Sweden. We are based in Lenart, Slovenia.",
+        a: "Germany, Austria, Switzerland, Belgium and the Netherlands. We have also worked in Sweden. We are based in Lenart, Slovenia.",
       },
       {
         q: "How fast do we get a quote?",
@@ -171,7 +173,7 @@ export const en: SiteCopy = {
       model: "Model",
       scope: "Scope of work",
     },
-    models: ["Crew on hourly rates", "Complete work package"],
+    models: ["Crew per project", "Complete work package"],
     consent: "I agree that Monting Plus stores my data to process this enquiry.",
     submit: "Send enquiry",
   },
@@ -192,8 +194,8 @@ export const en: SiteCopy = {
       items: [
         {
           title: "Steel structure erection",
-          text: "Heavy steel structures, halls, platforms and supporting structures to EN 1090, up to execution class EXC4.",
-          points: ["EN 1090 EXC4", "Bolting and welding", "Platforms, stairs, railings"],
+          text: "Heavy steel structures, halls, platforms and supporting structures.",
+          points: ["Halls and supporting structures", "Bolting and welding", "Platforms, stairs, railings"],
         },
         {
           title: "Conveyor systems",
@@ -234,12 +236,12 @@ export const en: SiteCopy = {
       title: "An assembly company from Slovenia with its own crews for sites across Europe",
       text: "We are based in Lenart, Slovenia. We send our own fitters and welders to sites abroad, led by our own foreman.",
       statement:
-        "We are not a staffing agency. We arrive on site as an organised crew, with a foreman, tools and responsibility for our part of the work.",
+        "We are not a staffing agency. We arrive on site as an organised crew, with a foreman and responsibility for our part of the work.",
       facts: [
         { value: "25", label: "Permanently employed fitters and welders" },
         { value: "14 years", label: "Of work abroad for our site manager" },
         { value: "650 t", label: "Of steel structure on one project" },
-        { value: "4 countries", label: "Germany, Austria, Belgium, Sweden" },
+        { value: "5 countries", label: "Germany, Austria, Switzerland, Belgium, the Netherlands" },
       ],
       teamTag: "Team",
       teamTitle: "The people who come to your site",
