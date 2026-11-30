@@ -1,0 +1,558 @@
+/*
+ * Site-wide header and menu, monochrome, Inter + Space Mono.
+ * Own tokens on .sn so it works on every page, inside .rf or not.
+ */
+
+.sn {
+  --sn-ink: #0b0b0c;
+  --sn-paper: #ffffff;
+  --sn-line: #e4e4e6;
+  --sn-dark-line: rgb(255 255 255 / 0.16);
+  --sn-edge: clamp(16px, 2.4vw, 36px);
+  --sn-head: 64px;
+  --sn-cw: min(calc(100% - 2 * var(--sn-edge)), 1360px);
+  --sn-sans: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+  --sn-mono: var(--font-space-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --sn-ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+  display: contents;
+  font-family: var(--sn-sans);
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+}
+
+html:has(.sn) {
+  scroll-padding-top: 64px;
+}
+
+.sn :focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Bar                                                                  */
+/* ------------------------------------------------------------------ */
+
+.sn-head {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 60;
+  height: var(--sn-head);
+  color: var(--sn-ink);
+  background: rgb(255 255 255 / 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--sn-line);
+  transition:
+    background-color 300ms var(--sn-ease),
+    color 300ms var(--sn-ease),
+    border-color 300ms var(--sn-ease),
+    backdrop-filter 300ms var(--sn-ease);
+}
+
+.sn-head[data-tone="dark"] {
+  color: var(--sn-paper);
+  background: transparent;
+  backdrop-filter: none;
+  border-color: transparent;
+}
+
+.sn-head[data-open] {
+  border-color: var(--sn-dark-line);
+}
+
+/* The menu carries its own button; the bar's steps aside while it is open. */
+.sn-head .sn-head__end > .sn-btn {
+  transition:
+    background-color 220ms var(--sn-ease),
+    color 220ms var(--sn-ease),
+    transform 160ms var(--sn-ease),
+    opacity 260ms var(--sn-ease),
+    visibility 0s;
+}
+
+.sn-head[data-open] .sn-head__end > .sn-btn {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 200ms var(--sn-ease), visibility 0s linear 200ms;
+}
+
+.sn-head__in {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: var(--sn-cw);
+  margin-inline: auto;
+}
+
+.sn-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.sn-brand img {
+  height: 30px;
+  width: auto;
+  transition: filter 300ms var(--sn-ease);
+}
+
+.sn-head[data-tone="dark"] .sn-brand img {
+  filter: brightness(0) invert(1);
+}
+
+.sn-nav {
+  display: none;
+  align-items: center;
+  gap: 34px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.sn-link {
+  padding: 12px 0;
+  background: linear-gradient(currentColor, currentColor) left calc(100% - 9px) / 0 1px no-repeat;
+  transition: background-size 320ms var(--sn-ease), opacity 200ms;
+}
+
+.sn-link:hover,
+.sn-link[aria-current="page"] {
+  background-size: 100% 1px;
+}
+
+.sn-head__end {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Button */
+
+.sn-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 40px;
+  padding: 0 18px;
+  background: var(--sn-ink);
+  color: var(--sn-paper);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  white-space: nowrap;
+  transition: background-color 220ms var(--sn-ease), color 220ms var(--sn-ease), transform 160ms var(--sn-ease);
+}
+
+.sn-btn svg {
+  width: 16px;
+  height: 16px;
+  transition: transform 320ms var(--sn-ease);
+}
+
+.sn-btn:hover {
+  background: #2d2e31;
+}
+
+.sn-btn:hover svg {
+  transform: translateX(4px);
+}
+
+.sn-btn:active {
+  transform: translateY(1px) scale(0.985);
+}
+
+.sn-head[data-tone="dark"] .sn-btn,
+.sn-btn--paper {
+  background: var(--sn-paper);
+  color: var(--sn-ink);
+}
+
+.sn-head[data-tone="dark"] .sn-btn:hover,
+.sn-btn--paper:hover {
+  background: #e7e7e9;
+}
+
+/* Language list */
+
+.sn-lang {
+  position: relative;
+}
+
+.sn-lang > button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 8px;
+  font-family: var(--sn-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.sn-lang > button svg {
+  width: 14px;
+  height: 14px;
+  transition: transform 320ms var(--sn-ease);
+}
+
+.sn-lang[data-open] > button svg {
+  transform: rotate(180deg);
+}
+
+.sn-lang ul {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  min-width: 184px;
+  padding: 6px;
+  background: var(--sn-paper);
+  color: var(--sn-ink);
+  border: 1px solid var(--sn-line);
+  box-shadow: 0 18px 40px -24px rgb(11 11 12 / 0.45);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-6px);
+  transform-origin: top right;
+  clip-path: inset(0 0 100% 0);
+  transition:
+    opacity 220ms var(--sn-ease),
+    transform 420ms var(--sn-ease),
+    clip-path 420ms var(--sn-ease),
+    visibility 0s linear 420ms;
+}
+
+.sn-lang[data-open] ul {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  clip-path: inset(0 0 0 0);
+  transition:
+    opacity 220ms var(--sn-ease),
+    transform 420ms var(--sn-ease),
+    clip-path 420ms var(--sn-ease),
+    visibility 0s;
+}
+
+.sn-lang ul a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 10px;
+  font-size: 14px;
+  transition: background-color 180ms;
+}
+
+.sn-lang ul a span {
+  font-family: var(--sn-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  color: #5f6166;
+}
+
+.sn-lang ul a:hover,
+.sn-lang ul a[aria-current="true"] {
+  background: #f2f2f3;
+}
+
+/* Burger: two lines that cross into an x */
+
+.sn-burger {
+  display: grid;
+  place-content: center;
+  gap: 6px;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+}
+
+.sn-burger span {
+  display: block;
+  width: 22px;
+  height: 1.5px;
+  background: currentColor;
+  transition: transform 520ms var(--sn-ease);
+}
+
+.sn-burger[aria-expanded="true"] span:first-child {
+  transform: translateY(3.75px) rotate(45deg);
+}
+
+.sn-burger[aria-expanded="true"] span:last-child {
+  transform: translateY(-3.75px) rotate(-45deg);
+}
+
+@media (min-width: 1024px) {
+  .sn-nav {
+    display: flex;
+  }
+
+  .sn-burger {
+    display: none;
+  }
+}
+
+@media (max-width: 1023px) {
+  .sn-lang {
+    display: none;
+  }
+}
+
+@media (max-width: 639px) {
+  .sn-head .sn-btn {
+    display: none;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Full-screen menu (below 1024px)                                       */
+/* ------------------------------------------------------------------ */
+
+.sn-menu {
+  position: fixed;
+  inset: 0;
+  z-index: 55;
+  display: flex;
+  flex-direction: column;
+  padding: calc(var(--sn-head) + 20px) calc(var(--sn-edge) + 14px) 32px;
+  background: var(--sn-ink);
+  color: var(--sn-paper);
+  overflow-y: auto;
+  visibility: hidden;
+  clip-path: inset(0 0 100% 0);
+  transition:
+    clip-path 560ms var(--sn-ease) 120ms,
+    visibility 0s linear 680ms;
+}
+
+.sn-menu[data-open] {
+  visibility: visible;
+  clip-path: inset(0 0 0 0);
+  transition:
+    clip-path 760ms var(--sn-ease),
+    visibility 0s;
+}
+
+.sn-menu nav {
+  display: grid;
+}
+
+.sn-menu nav a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 68px;
+  font-size: clamp(26px, 6vw, 40px);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+}
+
+.sn-menu nav a > svg {
+  width: 22px;
+  height: 22px;
+  margin-left: auto;
+  opacity: 0.5;
+  transition: transform 320ms var(--sn-ease), opacity 200ms;
+}
+
+.sn-menu nav a:hover > svg {
+  opacity: 1;
+  transform: translateX(4px);
+}
+
+.sn-menu nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+}
+
+/* Row rules draw left to right as the rows come in. */
+.sn-menu nav a::after,
+.sn-menu nav::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--sn-dark-line);
+  transform-origin: left;
+}
+
+.sn-menu nav {
+  position: relative;
+}
+
+.sn-menu nav::before {
+  top: 0;
+}
+
+.sn-menu nav a::after {
+  bottom: 0;
+}
+
+.sn-menu__num {
+  align-self: flex-start;
+  padding-top: 18px;
+  font-family: var(--sn-mono);
+  font-size: 11px;
+  letter-spacing: 0;
+  color: rgb(255 255 255 / 0.5);
+}
+
+.sn-menu__foot {
+  display: grid;
+  gap: 16px;
+  margin-top: auto;
+  padding-top: 40px;
+}
+
+.sn-menu__langs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.sn-menu__langs a {
+  display: grid;
+  place-items: center;
+  min-width: 48px;
+  min-height: 44px;
+  font-family: var(--sn-mono);
+  font-size: 13px;
+  text-transform: uppercase;
+  border: 1px solid var(--sn-dark-line);
+  transition: background-color 180ms, color 180ms, border-color 180ms;
+}
+
+.sn-menu__langs a:hover {
+  border-color: rgb(255 255 255 / 0.5);
+}
+
+.sn-menu__langs a[aria-current="true"] {
+  background: var(--sn-paper);
+  color: var(--sn-ink);
+}
+
+.sn-menu .sn-btn {
+  min-height: 52px;
+  font-size: 15px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Motion                                                               */
+/* ------------------------------------------------------------------ */
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Entrance on load: the bar drops in, then its parts rise in order. */
+  .sn-head {
+    animation: sn-drop 900ms var(--sn-ease) both;
+  }
+
+  .sn-brand,
+  .sn-nav > a,
+  .sn-head__end > * {
+    animation: sn-rise 1000ms var(--sn-ease) both;
+  }
+
+  .sn-brand {
+    animation-delay: 120ms;
+  }
+
+  .sn-nav > a {
+    animation-delay: calc(220ms + var(--i, 0) * 70ms);
+  }
+
+  .sn-head__end > :nth-child(1) {
+    animation-delay: 480ms;
+  }
+
+  .sn-head__end > :nth-child(2) {
+    animation-delay: 550ms;
+  }
+
+  .sn-head__end > :nth-child(3) {
+    animation-delay: 620ms;
+  }
+
+  /* Menu rows: rise out of a blur one after another, rules draw in. */
+  .sn-menu nav a,
+  .sn-menu__foot {
+    opacity: 0;
+    transform: translateY(32px);
+    filter: blur(8px);
+    transition:
+      opacity 220ms var(--sn-ease),
+      transform 360ms var(--sn-ease),
+      filter 220ms var(--sn-ease);
+  }
+
+  .sn-menu nav a::after,
+  .sn-menu nav::before {
+    transform: scaleX(0);
+    transition: transform 300ms var(--sn-ease);
+  }
+
+  .sn-menu[data-open] nav a,
+  .sn-menu[data-open] .sn-menu__foot {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    transition:
+      opacity 900ms var(--sn-ease),
+      transform 1000ms var(--sn-ease),
+      filter 900ms var(--sn-ease);
+    transition-delay: calc(200ms + var(--i, 0) * 70ms);
+  }
+
+  .sn-menu[data-open] nav::before,
+  .sn-menu[data-open] nav a::after {
+    transform: scaleX(1);
+    transition: transform 1100ms var(--sn-ease);
+    transition-delay: calc(160ms + var(--i, 0) * 70ms);
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sn-menu,
+  .sn-menu[data-open] {
+    clip-path: none;
+    opacity: 0;
+    transition: opacity 200ms, visibility 0s linear 200ms;
+  }
+
+  .sn-menu[data-open] {
+    opacity: 1;
+    transition: opacity 200ms, visibility 0s;
+  }
+
+  .sn-lang ul,
+  .sn-lang[data-open] ul {
+    transform: none;
+    clip-path: none;
+  }
+}
+
+@keyframes sn-drop {
+  from {
+    transform: translateY(-100%);
+  }
+}
+
+@keyframes sn-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+    filter: blur(6px);
+  }
+}

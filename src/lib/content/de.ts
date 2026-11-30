@@ -1,0 +1,282 @@
+import { companyName, sharedContact, street, town, vatNumber } from "./shared";
+import type { SiteCopy } from "./types";
+
+export const de: SiteCopy = {
+  meta: {
+    title: "Montagekolonnen für Stahlbau und Industriemontage",
+    description:
+      "Eigene Kolonnen aus Monteuren und Schweißern mit deutschsprachigem Vorarbeiter für Stahlbau, Fördertechnik und Revisionen in Deutschland, Österreich und Benelux.",
+  },
+  nav: {
+    links: [
+      { href: "/services", label: "Leistungen" },
+      { href: "/projects", label: "Referenzen" },
+      { href: "/about", label: "Unternehmen" },
+    ],
+    cta: "Anfrage senden",
+    menu: "Menü öffnen",
+    home: "Start",
+  },
+  hero: {
+    tag: "Montagekolonnen aus Slowenien",
+    title: "Eigene Kolonnen für Stahlbau, Fördertechnik und Industriemontage.",
+    crew: "Kolonne anfragen",
+    pack: "Gewerk vergeben",
+    facts: [
+      { label: "Zertifikate", lines: ["EN 1090 EXC4", "SCC", "DIN EN ISO 9606-1"] },
+      { label: "Einsatz in", lines: ["Deutschland, Österreich", "Benelux"] },
+      { label: "Team", lines: ["25 Monteure und Schweißer", "4–6 Personen sofort"] },
+    ],
+  },
+  field: {
+    label: "Unser Team",
+    lines: [
+      "25 fest angestellte Monteure und Schweißer, die seit Jahren gemeinsam auf Baustellen arbeiten.",
+      "Jede Kolonne kommt mit deutschsprachigem Vorarbeiter und eigenem Werkzeug.",
+    ],
+  },
+  areas: [
+    {
+      tag: "Stahlbau und Fördertechnik",
+      text: "Wir montieren Stahlkonstruktionen bis EXC4 nach EN 1090 und Förderanlagen von der Tragkonstruktion bis zum ausgerichteten Band.",
+      cta: { href: "/services", label: "Leistungen ansehen" },
+      items: ["Stahlbaumontage", "Fördertechnik", "Industrie- und Anlagenmontage"],
+    },
+    {
+      tag: "Revisionen und Schweißen",
+      text: "Für Revisionen stellen wir komplette Kolonnen, dazu geprüfte Schweißer nach DIN EN ISO 9606-1 und Monteure für Lüftungstechnik.",
+      cta: { href: "/projects", label: "Referenzen ansehen" },
+      items: ["Revisionen und Stillstände", "Schweißen nach ISO 9606-1", "Lüftungs- und Klimatechnik"],
+    },
+  ],
+  refs: {
+    tag: "Referenzen",
+    title: "Baustellen, auf denen unsere Kolonnen gearbeitet haben",
+    listLabel: "Projekte",
+    all: "Alle Referenzen",
+    items: [
+      {
+        key: "Zement",
+        place: "Deutschland",
+        title: "Zementwerk",
+        text: "Montage von 650 t Stahlkonstruktion und Einbau eines Wärmetauschers, mit 12 eigenen Monteuren und Schweißern.",
+        facts: ["12 Monteure und Schweißer", "650 t Stahlkonstruktion", "Wärmetauscher"],
+      },
+      {
+        key: "Revision",
+        place: "Deutschland",
+        title: "Industrielle Lüftung",
+        text: "Montage von Lüftung und Industriekanälen während des Anlagenstillstands, abgestimmt mit der Revisionsleitung.",
+        facts: ["Während des Stillstands", "Industriekanäle", "Lüftungsanlagen"],
+      },
+      {
+        key: "Luft",
+        place: "Airinotec",
+        title: "Industrielle Lüftung für Airinotec",
+        text: "Montage industrieller Lüftungsgeräte vor Ort, mit unserer Kolonne und eigenem Vorarbeiter.",
+        facts: ["Lüftungsgeräte", "Montage vor Ort", "Eigener Vorarbeiter"],
+      },
+      {
+        key: "Holz",
+        place: "Binderholz",
+        title: "Holzindustrie bei Binderholz",
+        text: "Industriemontage in einem Holzverarbeitungswerk, mit Koordination direkt auf der Baustelle.",
+        facts: ["Holzverarbeitung", "Industriemontage", "Koordination vor Ort"],
+      },
+    ],
+  },
+  models: [
+    {
+      label: "Innerhalb Ihrer Baustellenorganisation",
+      title: "Kolonne nach Stunden",
+      text: "Die Kolonne arbeitet nach Ihren Plänen und Ihrem Terminplan, Ihre Bauleitung gibt die Aufgaben vor. Abgerechnet werden die geleisteten Stunden (Regie).",
+      cta: "Kolonne anfragen",
+      items: ["4–6 Personen sofort", "Bis 12 Personen mittelfristig", "Eigener Vorarbeiter", "Abrechnung nach Stunden", "Komplette Teams für Revisionen"],
+    },
+    {
+      label: "Vereinbarter Umfang, Termin und Preis",
+      title: "Komplettes Gewerk",
+      text: "Wir übernehmen die Montage einer Stahlkonstruktion, einer Förderanlage oder eines anderen abgeschlossenen Gewerks und haften für die Ausführung.",
+      cta: "Gewerk vergeben",
+      items: ["Pauschal- oder Einheitspreis", "Haftung für die Ausführung", "Werkvertrag, keine Arbeitnehmerüberlassung"],
+    },
+  ],
+  specs: {
+    tag: "Vor dem Einsatz",
+    title: "Was wir regeln, bevor die Kolonne auf Ihre Baustelle kommt",
+    rows: [
+      { title: "Teamgröße", text: "4–6 Personen sofort, bis 12 mittelfristig, komplette Teams für Revisionen.", icon: "crew" },
+      { title: "Führung", text: "Jede Kolonne hat einen deutschsprachigen Vorarbeiter. Unser Bauleiter hat 14 Jahre Auslandserfahrung.", icon: "lead" },
+      { title: "Entsendung", text: "A1-Bescheinigungen und Entsendemeldung im Einsatzland, erledigt vor der Abreise.", icon: "papers" },
+      { title: "Werkzeug", text: "Die Kolonne kommt mit eigenem Werkzeug und eigener Ausrüstung.", icon: "tools" },
+      { title: "Unterkunft und Anreise", text: "Unterkunft und Anreise der Kolonne organisieren wir.", icon: "travel" },
+    ],
+  },
+  faq: {
+    tag: "Fragen",
+    title: "Fragen zu Entsendung und Einsatz vor Ort",
+    items: [
+      {
+        q: "Ist das Arbeitnehmerüberlassung?",
+        a: "Nein. Wir arbeiten auf Werkvertrag oder als Nachunternehmer. Die Kolonne führt unser Vorarbeiter, Ihre Bauleitung legt Umfang und Termine fest.",
+      },
+      {
+        q: "Wie viele Personen können Sie stellen?",
+        a: "4 bis 6 Personen sofort, bis 12 mittelfristig. Komplette Teams für Revisionen planen wir mit Ihnen im Voraus.",
+      },
+      {
+        q: "Wer kümmert sich um A1 und Entsendemeldung?",
+        a: "Wir. A1-Bescheinigungen und die Meldung im Einsatzland sind erledigt, bevor die Kolonne abreist.",
+      },
+      {
+        q: "Wie rechnen Sie ab?",
+        a: "Nach geleisteten Stunden (Regie) oder pauschal bzw. nach Einheitspreis für ein vereinbartes Gewerk.",
+      },
+      {
+        q: "Bringt die Kolonne Werkzeug mit und hat sie eine Unterkunft?",
+        a: "Die Kolonne kommt mit eigenem Werkzeug und eigener Ausrüstung. Unterkunft und Anreise organisieren wir.",
+      },
+      {
+        q: "Haben Sie VCA?",
+        a: "Nein. Wir haben SCC, EN 1090 EXC4 und Schweißerprüfungen nach DIN EN ISO 9606-1.",
+      },
+      {
+        q: "In welchen Ländern arbeiten Sie?",
+        a: "Bisher in Deutschland, Österreich, Belgien und Schweden. Unser Sitz ist in Lenart, Slowenien.",
+      },
+      {
+        q: "Wie schnell bekommen wir ein Angebot?",
+        a: "Wir antworten innerhalb eines Werktages, mit Teamvorschlag und Abrechnungsart.",
+      },
+    ],
+  },
+  contact: {
+    tag: "Kontakt",
+    title: "Anfrage für Ihre Baustelle",
+    personLabel: "Ihr Ansprechpartner",
+    personRole: "Geschäftsführer",
+    emailLabel: "E-Mail",
+    phoneLabel: "Telefon",
+    whatsapp: "WhatsApp",
+    formTitle: "Anfrageformular",
+    formText: "Mit Einsatzort, Umfang, Arbeitsbeginn und Personenzahl erstellen wir ein Angebot. Wir antworten innerhalb eines Werktages.",
+    fields: {
+      name: "Vor- und Nachname",
+      company: "Firma",
+      email: "E-Mail",
+      phone: "Telefon",
+      site: "Einsatzort",
+      start: "Arbeitsbeginn",
+      people: "Anzahl Personen",
+      model: "Modell",
+      scope: "Leistungsumfang",
+    },
+    models: ["Kolonne nach Stunden", "Komplettes Gewerk"],
+    consent: "Ich bin einverstanden, dass Monting Plus meine Daten zur Bearbeitung der Anfrage speichert.",
+    submit: "Anfrage senden",
+  },
+  footer: {
+    contact: "Kontakt",
+    pages: "Seiten",
+    company: "Unternehmen",
+    legal: "Impressum",
+    country: "Slowenien",
+    photoNote: "Die Fotos sind Platzhalter, bis eigene Baustellenfotos veröffentlicht sind.",
+  },
+  pages: {
+    services: {
+      tag: "Leistungen",
+      meta: "Leistungen",
+      title: "Montage von Stahlkonstruktionen, Fördertechnik und Industrieanlagen",
+      text: "Eigene Kolonnen mit Vorarbeiter vor Ort, als Verstärkung Ihrer Baustelle oder als Nachunternehmer für ein komplettes Gewerk.",
+      items: [
+        {
+          title: "Stahlbaumontage",
+          text: "Schwere Stahlkonstruktionen, Hallen, Bühnen und Tragkonstruktionen nach EN 1090, bis Ausführungsklasse EXC4.",
+          points: ["EN 1090 EXC4", "Schrauben und Schweißen", "Bühnen, Treppen, Geländer"],
+        },
+        {
+          title: "Fördertechnik",
+          text: "Förderbänder und Materialflusssysteme, von der Tragkonstruktion bis zum ausgerichteten und übergebenen Band.",
+          points: ["Bandförderer", "Tragkonstruktionen", "Ausrichten und Übergabe"],
+        },
+        {
+          title: "Industriemontage",
+          text: "Anlagen- und Maschinenmontage, Industriebühnen und Umbauten bestehender Linien.",
+          points: ["Anlagenmontage", "Industriebühnen", "Umbauten von Linien"],
+        },
+        {
+          title: "Revisionen und Stillstände",
+          text: "Komplette Kolonnen für geplante Anlagenstillstände und dringende Einsätze, bei denen jede Stunde zählt.",
+          points: ["Geplante Revisionen", "Anlagenstillstände", "Dringende Einsätze"],
+        },
+        {
+          title: "Schweißen",
+          text: "Geprüfte Schweißer nach DIN EN ISO 9606-1 für Stahlbau, Revisionen und Montage vor Ort.",
+          points: ["DIN EN ISO 9606-1", "Konstruktionsschweißen", "Schweißen auf der Baustelle"],
+        },
+        {
+          title: "Lüftungs- und Klimatechnik",
+          text: "Industriekanäle, Lüftungsanlagen und raumlufttechnische Geräte.",
+          points: ["Industriekanäle", "Lüftungsanlagen", "RLT-Geräte"],
+        },
+      ],
+    },
+    projects: {
+      tag: "Referenzen",
+      meta: "Referenzen",
+      title: "Projekte, auf denen unsere Kolonnen gearbeitet haben",
+      text: "Art des Projekts, Umfang und Rolle der Kolonne. Kundendaten nennen wir nur, wenn der Kunde zustimmt.",
+    },
+    about: {
+      tag: "Unternehmen",
+      meta: "Unternehmen",
+      title: "Montageunternehmen aus Slowenien mit eigenen Kolonnen für Baustellen in Europa",
+      text: "Unser Sitz ist in Lenart, Slowenien. Auf Baustellen im Ausland schicken wir eigene Monteure und Schweißer, geführt von unserem Vorarbeiter.",
+      statement:
+        "Wir sind keine Personalvermittlung. Wir kommen als organisierte Kolonne auf die Baustelle, mit Vorarbeiter, Werkzeug und Verantwortung für unser Gewerk.",
+      facts: [
+        { value: "25", label: "Fest angestellte Monteure und Schweißer" },
+        { value: "14 Jahre", label: "Auslandserfahrung unseres Bauleiters" },
+        { value: "650 t", label: "Stahlkonstruktion in einem Projekt" },
+        { value: "4 Länder", label: "Deutschland, Österreich, Belgien, Schweden" },
+      ],
+      teamTag: "Team",
+      teamTitle: "Die Leute, die auf Ihre Baustelle kommen",
+      team: [
+        { title: "Bauleiter", text: "14 Jahre Industriemontage im Ausland. Stimmt sich direkt mit Ihrem Projektleiter ab." },
+        { title: "Vorarbeiter", text: "Sprechen Deutsch und führen Arbeit, Arbeitssicherheit und Berichte auf der Baustelle." },
+        { title: "Monteure und Schweißer", text: "Feste Mannschaft, eingespielt auf Industriebaustellen. Schweißer mit Prüfung nach ISO 9606-1." },
+      ],
+      chainTag: "Führung",
+      chainTitle: "Wer wem auf der Baustelle berichtet",
+      chain: ["Projektleiter des Auftraggebers", "Bauleiter Monting Plus", "Vorarbeiter", "Monteure und Schweißer"],
+      industriesTag: "Branchen",
+      industriesTitle: "Werke, in denen wir arbeiten",
+      industries: [
+        { title: "Zementindustrie", text: "Montagen und Revisionen in Zementwerken." },
+        { title: "Kalkindustrie", text: "Arbeit in heißen und staubigen Umgebungen." },
+        { title: "Chemische Industrie", text: "Abgestimmte Montage in regulierten Werken." },
+        { title: "Energie", text: "Stahlkonstruktionen, Kanäle und technische Anlagen." },
+        { title: "Holzverarbeitung", text: "Fördertechnik und Industrieanlagen." },
+        { title: "Schwerindustrie", text: "Kolonnen für anspruchsvolle Projekte in Europa." },
+      ],
+    },
+    legal: {
+      tag: "Impressum",
+      meta: "Impressum",
+      title: "Impressum und Unternehmensdaten",
+      text: `Angaben zu ${companyName} für Geschäftspartner.`,
+      rows: [
+        { label: "Unternehmen", value: companyName },
+        { label: "Anschrift", value: `${street}\n${town}\nSlowenien` },
+        { label: "Geschäftsführer", value: sharedContact.managingDirector },
+        { label: "Telefon", value: sharedContact.phone },
+        { label: "E-Mail", value: sharedContact.email },
+        { label: "USt-IdNr.", value: vatNumber },
+        { label: "Registergericht", value: "Bezirksgericht Maribor (Okrožno sodišče Maribor)" },
+        { label: "Registernummer", value: "Amtliche Bestätigung ausstehend" },
+      ],
+    },
+  },
+};
