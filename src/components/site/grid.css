@@ -640,6 +640,110 @@ html:has(.rf) {
   }
 }
 
+/* Reference slider: photographs at their own ratio, one fixed height. */
+.rf-slider {
+  position: relative;
+  border-bottom: 1px solid var(--line);
+}
+
+.rf-slider__track {
+  display: flex;
+  gap: 1px;
+  height: clamp(300px, 56vh, 560px);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  background: var(--line);
+}
+
+.rf-slider__track::-webkit-scrollbar {
+  display: none;
+}
+
+.rf-slider__track:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: -2px;
+}
+
+.rf-slider__slide {
+  position: relative;
+  flex: none;
+  height: 100%;
+  max-width: 88%;
+  overflow: hidden;
+  scroll-snap-align: start;
+  background: var(--fill);
+}
+
+.rf-slider__slide > img {
+  object-fit: cover;
+}
+
+/* Company mark on every own photograph. */
+.rf-slider__mark {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px 6px 7px;
+  background: rgb(255 255 255 / 0.92);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  pointer-events: none;
+}
+
+.rf-slider__mark img {
+  width: auto;
+  height: 21px;
+}
+
+.rf-slider__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  border-top: 1px solid var(--line);
+}
+
+.rf-slider__btns {
+  display: flex;
+  gap: 8px;
+}
+
+.rf-slider__btns button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+  transition: background 200ms var(--ease), color 200ms var(--ease);
+}
+
+.rf-slider__btns button:hover:not(:disabled) {
+  background: var(--ink);
+  color: #fff;
+}
+
+.rf-slider__btns button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.rf-slider__btns svg {
+  width: 16px;
+  height: 16px;
+}
+
 .rf-area {
   display: flex;
   flex-direction: column;

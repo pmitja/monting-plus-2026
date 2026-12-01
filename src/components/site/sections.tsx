@@ -10,8 +10,8 @@ import { FaqAccordion, PlayOnView } from "./client";
 import { IsoIcon } from "./iso-icons";
 
 /*
- * Every photograph under /images/site is an AI-generated stand-in
- * (prompts in the .json sidecars). Replace with own site photographs.
+ * Photographs under /images/site: ref-* are own site photographs, the rest
+ * are AI-generated stand-ins (see the .json sidecars). Replace those with own ones.
  */
 export const site = (name: string) => `/images/site/${name}.jpg`;
 
@@ -75,6 +75,7 @@ export function BandRow({
   cta,
   titleAsTag,
   heading,
+  media,
 }: {
   id: string;
   image: string;
@@ -87,13 +88,17 @@ export function BandRow({
   /** Home page style: the title sits in the black tag, `heading` is the large line and the text sits under it. */
   titleAsTag?: boolean;
   heading?: string;
+  /** Replaces the single photograph, e.g. with a slider. */
+  media?: React.ReactNode;
 }) {
   return (
     <section id={id} className="rf-sec" aria-labelledby={`${id}-title`}>
       <div className="rf-wrap rf-cross">
-        <div className="rf-band">
-          <Image src={image} alt="" fill sizes="(min-width: 1440px) 1360px, 100vw" />
-        </div>
+        {media ?? (
+          <div className="rf-band">
+            <Image src={image} alt="" fill sizes="(min-width: 1440px) 1360px, 100vw" />
+          </div>
+        )}
         <div className="rf-grid rf-grid--area border-t border-[var(--line)]">
           <div className="rf-pad rf-area">
             {titleAsTag ? (

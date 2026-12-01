@@ -4,12 +4,12 @@ import { ArrowRight, Construction, Factory, Fan, Flame, MoveHorizontal, Tent, Ti
 import { Link } from "@/i18n/navigation";
 import type { SiteCopy } from "@/lib/content";
 
-import { PhotoField, RefsChapters } from "./client";
+import { PhotoField, RefSlider, RefsChapters, type Slide } from "./client";
 import { BandRow, Cards, Faq, Head, Models, PageHero, Specs, site } from "./sections";
 
 const fieldPhotos = [
   "steel", "welding", "conveyor", "crew", "shutdown", "installation", "hvac", "kit", "ind-cement",
-  "ind-energy", "ref-cement", "ind-heavy", "proof", "ind-wood", "ref-shutdown", "ind-chemical", "page-crew", "ind-lime",
+  "ind-energy", "ref-eisenhuettenstadt-1", "ref-dotternhausen-cover", "ref-stolberg-1", "ref-hamburg-1", "ref-allmendingen-1", "ind-heavy", "proof", "ind-wood", "ind-chemical", "page-crew", "ind-lime",
 ].map(site);
 
 const areaPhotos = [site("steel"), site("welding")];
@@ -17,7 +17,33 @@ const areaIcons = [
   [Construction, MoveHorizontal, Factory, Fan, Tent],
   [Timer, Flame],
 ];
-const refPhotos = ["ref-cement", "ref-shutdown", "ref-ventilation", "ref-wood"].map(site);
+const refPhotos = ["ref-eisenhuettenstadt-1", "ref-dotternhausen-cover", "ref-stolberg-1", "ref-hamburg-1", "ref-allmendingen-1"].map(site);
+/** Own site photographs per reference (width / height), shown as a slider on the projects page. */
+const refSlides: Record<number, Slide[]> = {
+  0: [
+    { src: site("ref-eisenhuettenstadt-1"), ar: 4 / 3 },
+    { src: site("ref-eisenhuettenstadt-2"), ar: 4 / 3 },
+    { src: site("ref-eisenhuettenstadt-3"), ar: 3 / 4 },
+    { src: site("ref-eisenhuettenstadt-4"), ar: 3 / 4 },
+    { src: site("ref-eisenhuettenstadt-5"), ar: 3 / 4 },
+  ],
+  1: [
+    { src: site("ref-dotternhausen-1"), ar: 3 / 4 },
+    { src: site("ref-dotternhausen-2"), ar: 3 / 4 },
+    { src: site("ref-dotternhausen-3"), ar: 3 / 4 },
+    { src: site("ref-dotternhausen-4"), ar: 3 / 4 },
+    { src: site("ref-dotternhausen-5"), ar: 4 / 3 },
+  ],
+  2: [1, 2, 3, 4].map((n) => ({ src: site(`ref-stolberg-${n}`), ar: 4 / 3 })),
+  3: [
+    { src: site("ref-hamburg-1"), ar: 4 / 3 },
+    { src: site("ref-hamburg-2"), ar: 4 / 3 },
+    { src: site("ref-hamburg-3"), ar: 4 / 3 },
+    { src: site("ref-hamburg-4"), ar: 3 / 4 },
+    { src: site("ref-hamburg-5"), ar: 4 / 3 },
+  ],
+  4: [1, 2, 3, 4, 5].map((n) => ({ src: site(`ref-allmendingen-${n}`), ar: 4 / 3 })),
+};
 const servicePhotos = ["steel", "conveyor", "installation", "shutdown", "welding", "hvac"].map(site);
 
 const num = (i: number, of: number) => `${String(i + 1).padStart(2, "0")} / ${String(of).padStart(2, "0")}`;
@@ -170,6 +196,11 @@ export function ProjectsPage({ copy }: { copy: SiteCopy }) {
           key={item.title}
           id={`projekt-${i + 1}`}
           image={refPhotos[i]}
+          media={
+            refSlides[i] ? (
+              <RefSlider slides={refSlides[i]} label={item.title} prev={copy.refs.prev} next={copy.refs.next} />
+            ) : undefined
+          }
           label={`${num(i, items.length)} · ${item.place}`}
           title={item.title}
           text={item.text}

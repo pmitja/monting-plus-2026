@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 
 import { usePathname } from "@/i18n/navigation";
 import type { SiteCopy } from "@/lib/content";
@@ -135,7 +136,7 @@ export function PhotoField({ copy, photos }: { copy: SiteCopy; photos: string[] 
 }
 
 /* ------------------------------------------------------------------ */
-/* References: pinned while the four projects pass, one per stretch      */
+/* References: pinned while the projects pass, one per stretch           */
 /* ------------------------------------------------------------------ */
 
 export function RefsChapters({ copy, photos }: { copy: SiteCopy; photos: string[] }) {
@@ -446,4 +447,101 @@ export function SmoothScroll() {
   }, []);
 
   return null;
+}
+
+/* ------------------------------------------------------------------ */
+/* Reference slider: own site photographs at their own aspect ratio,   */
+/* swiped or stepped with the buttons, each with the company mark.     */
+/* ------------------------------------------------------------------ */
+
+export type Slide = { src: string; ar: number };
+
+export function RefSlider({
+  slides,
+  label,
+  prev,
+  next,
+}: {
+  slides: Slide[];
+  label: string;
+  prev: string;
+  next: string;
+}) {
+  const track = useRef<HTMLDivElement>(null);
+  const [index, setIndex] = useState(0);
+  const [atEnd, setAtEnd] = useState(false);
+
+  const sync = useCallback(() => {
+    const el = track.current;
+    if (!el) return;
+    const end = el.scrollLeft >= el.scrollWidth - el.clientWidth - 2;
+    const items = Array.from(el.children) as HTMLElement[];
+    let nearest = 0;
+    items.forEach((item, i) => {
+      if (Math.abs(item.offsetLeft - el.scrollLeft) < Math.abs(items[nearest].offsetLeft - el.scrollLeft)) nearest = i;
+    });
+    setAtEnd(end);
+    setIndex(end ? items.length - 1 : nearest);
+  }, []);
+
+  useEffect(() => {
+    sync();
+    window.addEventListener("resize", sync);
+    return () => window.removeEventListener("resize", sync);
+  }, [sync]);
+
+  const go = (dir: 1 | -1) => {
+    const el = track.current;
+    if (!el) return;
+    const items = Array.from(el.children) as HTMLElement[];
+    const from = dir < 0 && atEnd ? items.findIndex((item) => item.offsetLeft + item.offsetWidth > el.scrollLeft + 2) + 1 : index;
+    const target = items[Math.min(items.length - 1, Math.max(0, from + dir))];
+    el.scrollTo({ left: target.offsetLeft, behavior: reduced() ? "auto" : "smooth" });
+  };
+
+  const pad = (n: number) => String(n).padStart(2, "0");
+
+  return (
+    <div className="rf-slider">
+      <div
+        ref={track}
+        className="rf-slider__track"
+        role="region"
+        aria-roledescription="carousel"
+        aria-label={label}
+        tabIndex={0}
+        onScroll={sync}
+      >
+        {slides.map((slide, i) => (
+          <div
+            key={slide.src}
+            className="rf-slider__slide"
+            style={{ aspectRatio: String(slide.ar) }}
+            role="group"
+            aria-roledescription="slide"
+            aria-label={`${i + 1} / ${slides.length}`}
+          >
+            <Image src={slide.src} alt="" fill sizes="(min-width: 1024px) 50vw, 90vw" priority={i === 0} />
+            <span className="rf-slider__mark" aria-hidden="true">
+              <Image src="/images/monting-plus-logo-transparent.png" alt="" width={19} height={21} />
+              <span>Monting Plus</span>
+            </span>
+          </div>
+        ))}
+      </div>
+      <div className="rf-slider__bar">
+        <span className="rf-mono" aria-live="polite">
+          {pad(index + 1)} / {pad(slides.length)}
+        </span>
+        <div className="rf-slider__btns">
+          <button type="button" onClick={() => go(-1)} disabled={index === 0} aria-label={prev}>
+            <ArrowLeft aria-hidden="true" />
+          </button>
+          <button type="button" onClick={() => go(1)} disabled={atEnd} aria-label={next}>
+            <ArrowRight aria-hidden="true" />
+          </button>
+        </div>
+      </div>
+    </div>
+  );
 }

@@ -54,12 +54,14 @@ Competitors in DE/AT/NL rarely show certificates, crew size or concrete referenc
 ## Evidence on Hand
 
 - **References:**
-  - Cement plant in Germany: 650 t of steel structure, 12 fitters and welders, heat exchanger installation.
-  - Industrial ventilation in Germany during a shutdown.
-  - Airinotec, industrial ventilation.
-  - Binderholz, wood processing.
+  - Steelworks in Eisenhüttenstadt, Germany: replacement of a 78 t crane runway girder (Kranbahnträger), tandem lift with two mobile cranes (added 2026-12-01).
+  - Prototype power plant at a cement works in Dotternhausen, Germany: 850 t of steel structure and a 450 t heat exchanger, 12 fitters and welders (updated 2026-12-01, replaces the earlier 650 t figure).
+  - Schwermetall, Stolberg, Germany: replacement of crane runway girders (Kranbahnträger), 220 m in total (added 2026-12-01).
+  - Aurubis, Hamburg, Germany: installation of a new converter, steel structure and all mechanical equipment (added 2026-12-01).
+  - Schwenk cement works, Allmendingen, Germany: smaller power plant, 300 t of steel structure and a 200 t heat exchanger with all associated mechanical equipment (added 2026-12-01).
+  - Not shown on the site (removed 2026-12-01 at the client's request, as they had no own photographs): industrial ventilation in Germany during a shutdown; Airinotec, industrial ventilation; Binderholz, wood processing.
 - **Certificates and documents:** SCC (TÜV, SGU VAZ Dok. 018), welder certificates (EN ISO 9606-1, processes 111 and 136, TÜV Rheinland), work-at-height training, forklift, telehandler and aerial work platform licences (DGUV), rescuer certificate, PPE for work at height, insurance certificate, tax exemption certificate, A1 forms.
-- **Photographs:** there are no own site photographs yet. Every photograph on the site is a stand-in until the client supplies real ones, and must be listed as such.
+- **Photographs:** own site photographs exist only for the references with a photo slider (public/images/site/ref-eisenhuettenstadt-*, ref-dotternhausen-*, ref-stolberg-*, ref-hamburg-*, ref-allmendingen-*; added 2026-12-01). Every other photograph is a stand-in until the client supplies real ones, and must be listed as such.
 - **Never fabricate:** testimonials, client logos, project durations or figures beyond the above.
 
 ## Product Principles

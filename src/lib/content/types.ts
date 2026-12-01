@@ -44,6 +44,9 @@ export type SiteCopy = {
     title: string;
     listLabel: string;
     all: string;
+    /** Labels for the photo slider buttons. */
+    prev: string;
+    next: string;
     items: { key: string; place: string; title: string; text: string; facts: string[] }[];
   };
   /** The two ways to hire us, shown as a white and a grey column. */
