@@ -271,19 +271,39 @@ export function PlayOnView({ className, children }: { className?: string; childr
     const el = root.current;
     if (!el) return;
     const rows = Array.from(el.children) as HTMLElement[];
+    function replay(event: PointerEvent) {
+      if (event.pointerType !== "mouse" || reduced()) return;
+      const row = event.currentTarget as HTMLElement;
+      row.setAttribute("data-play", "");
+    }
+
+    function reset(event: AnimationEvent) {
+      if (event.animationName.startsWith("spec-")) {
+        (event.currentTarget as HTMLElement).removeAttribute("data-play");
+      }
+    }
+
     const io = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
-          if (entry.isIntersecting) {
-            (entry.target as HTMLElement).dataset.play = "true";
-            io.unobserve(entry.target);
-          }
+          if (entry.intersectionRatio >= 0.6 && !reduced()) entry.target.setAttribute("data-play", "");
+          else if (!entry.isIntersecting) entry.target.removeAttribute("data-play");
         }
       },
-      { threshold: 0.6 },
+      { threshold: [0, 0.6] },
     );
-    rows.forEach((row) => io.observe(row));
-    return () => io.disconnect();
+    rows.forEach((row) => {
+      io.observe(row);
+      row.addEventListener("pointerenter", replay);
+      row.addEventListener("animationend", reset);
+    });
+    return () => {
+      io.disconnect();
+      rows.forEach((row) => {
+        row.removeEventListener("pointerenter", replay);
+        row.removeEventListener("animationend", reset);
+      });
+    };
   }, []);
 
   return (

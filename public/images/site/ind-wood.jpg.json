@@ -1,7 +1,12 @@
 {
-  "generator": "fal-ai/flux-pro/v1.1-ultra",
-  "prompt": "Long chain conveyor for logs and timber in a large sawmill hall, a fitter adjusting the conveyor drive, stacks of sawn timber, sawdust. Candid documentary photograph taken on a real industrial site, flat overcast daylight, muted desaturated colours, natural film grain, slightly imperfect framing, worn dirty workwear and scuffed hard hats, rusty steel with chalk and paint marks, nobody posing, nobody looking at the camera, plain unmarked steel with no lettering, no numbers, no signs, no text, no logos, no watermarks.",
+  "generator": "google/nano-banana-3/edit",
+  "prompt": "Large sawmill hall: fitters installing a long new log chain conveyor, lifting a steel conveyor section with a crane, stacks of timber, sawdust in the light. Use the attached photographs from our own construction sites only as reference for the real look of the work: the type of plants, steel structures, cranes, colours, workwear and lighting. Create a NEW photograph, not a copy. Powerful, high-impact professional industrial photography for a company website: strong composition, sense of huge scale and weight, dramatic but natural light, rich realistic colour (red and yellow cranes, blue and grey primed steel, fluorescent yellow and orange high-visibility workwear), crisp detail, shot on a full-frame camera. Workers wear hard hats, high-visibility jackets and fall-arrest harnesses, they are busy working, nobody poses or looks at the camera. Photorealistic, believable, not CGI, not over-processed. No text, no lettering, no company names, no logos on cranes, clothing or steel, no watermarks.",
+  "reference_photos": [
+    "ref-stolberg-1.jpg",
+    "ref-stolberg-4.jpg",
+    "ref-dotternhausen-4.jpg"
+  ],
   "aspect_ratio": "4:3",
   "synthetic": true,
-  "note": "AI-generated stand-in, replace with own site photograph"
+  "note": "AI-generated from own site photographs as reference, replace with own site photograph"
 }

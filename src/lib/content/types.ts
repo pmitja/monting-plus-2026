@@ -5,7 +5,7 @@
 
 export type Link = { href: string; label: string };
 
-export type IsoName = "crew" | "lead" | "papers" | "tools" | "travel";
+export type SpecIconName = "crew" | "lead" | "papers" | "tools" | "travel";
 
 /** Opening of every subpage: breadcrumb, title, one paragraph. */
 export type PageHead = {
@@ -61,7 +61,7 @@ export type SiteCopy = {
   specs: {
     tag: string;
     title: string;
-    rows: { title: string; text: string; icon: IsoName }[];
+    rows: { title: string; text: string; icon: SpecIconName }[];
   };
   faq: { tag: string; title: string; items: { q: string; a: string }[] };
   contact: {

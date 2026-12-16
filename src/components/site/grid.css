@@ -324,7 +324,7 @@ html:has(.rf) {
 .rf-hero__img img {
   object-fit: cover;
   object-position: 62% 50%;
-  filter: grayscale(0.35) contrast(1.06);
+  filter: contrast(1.04);
 }
 
 .rf-hero::before {
@@ -333,9 +333,9 @@ html:has(.rf) {
   inset: 0;
   z-index: -1;
   background:
-    linear-gradient(90deg, rgb(8 8 9 / 0.9) 0%, rgb(8 8 9 / 0.66) 42%, rgb(8 8 9 / 0.2) 78%),
-    linear-gradient(0deg, rgb(8 8 9 / 0.85) 0%, rgb(8 8 9 / 0) 38%),
-    rgb(8 8 9 / 0.3);
+    linear-gradient(90deg, rgb(8 8 9 / 0.88) 0%, rgb(8 8 9 / 0.6) 38%, rgb(8 8 9 / 0) 72%),
+    linear-gradient(0deg, rgb(8 8 9 / 0.85) 0%, rgb(8 8 9 / 0) 36%),
+    linear-gradient(180deg, rgb(8 8 9 / 0.45) 0%, rgb(8 8 9 / 0) 18%);
 }
 
 /* Text sits in the shared container, a little above the middle. */
@@ -626,7 +626,6 @@ html:has(.rf) {
 
 .rf-band img {
   object-fit: cover;
-  filter: grayscale(0.3);
   transition: transform 1200ms var(--ease);
 }
 
@@ -1157,7 +1156,7 @@ html:has(.rf) {
 }
 
 /* ------------------------------------------------------------------ */
-/* Spec rows with drawn isometric icons                                 */
+/* Spec rows with animated line icons                                   */
 /* ------------------------------------------------------------------ */
 
 .rf-specs {
@@ -1166,7 +1165,8 @@ html:has(.rf) {
 
 .rf-spec {
   display: grid;
-  grid-template-columns: 1fr 96px;
+  grid-template-columns: 1fr clamp(80px, 25vw, 96px);
+  overflow-wrap: anywhere;
   grid-template-areas:
     "t i"
     "p i";
@@ -1221,135 +1221,90 @@ html:has(.rf) {
   }
 }
 
-.rf-iso {
-  width: 84px;
-  height: 84px;
-  overflow: visible;
+.rf-spec__drawing {
+  width: min(84px, 90%);
+  height: auto;
+  color: var(--ink);
+  fill: var(--paper);
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linejoin: round;
+  stroke-linecap: round;
 }
 
 @media (min-width: 1024px) {
-  .rf-iso {
+  .rf-spec__drawing {
     width: 124px;
-    height: 124px;
   }
 }
 
-.rf-iso polygon,
-.rf-iso path {
-  fill: var(--paper);
-  stroke: var(--ink);
-  stroke-width: 1;
-  stroke-linejoin: round;
-  vector-effect: non-scaling-stroke;
-}
-
-.rf-iso path[fill="none"] {
-  fill: none;
-}
-
-.rf-iso g {
-  transform-box: view-box;
-}
-
+/* Each gesture starts and ends at rest so it can replay on pointer entry. */
 @media (prefers-reduced-motion: no-preference) {
-  .rf-spec[data-play="true"] .a-drop {
-    animation: iso-drop 3.2s var(--ease) 3;
+  .rf-spec[data-play] .rf-spec__drawing [class] {
+    animation: var(--gesture) 1.25s cubic-bezier(0.65, 0, 0.25, 1) var(--d, 0ms);
   }
 
-  .rf-spec[data-play="true"] .a-blink {
-    animation: iso-blink 3.2s ease-in-out 3;
+  .spec-left {
+    --gesture: spec-move;
+    --pose: translate(17px, 10px);
   }
 
-  .rf-spec[data-play="true"] .a-bob {
-    animation: iso-bob 3s ease-in-out 3;
+  .spec-right {
+    --gesture: spec-move;
+    --pose: translate(-17px, 10px);
   }
 
-  .rf-spec[data-play="true"] .a-flow {
-    animation: iso-flow 1s linear 9;
+  .spec-helmet {
+    --gesture: spec-move;
+    --pose: translateY(-9px);
   }
 
-  .rf-spec[data-play="true"] .a-lift {
-    animation: iso-lift 3.2s var(--ease) 3;
+  .spec-form {
+    --gesture: spec-move;
+    --pose: translate(-9px, 10px);
   }
 
-  .rf-spec[data-play="true"] .a-march {
-    animation: iso-flow 1s linear 9;
+  .spec-trace {
+    --gesture: spec-draw;
+    stroke-dasharray: 1;
   }
 
-  .rf-spec[data-play="true"] .a-pulse {
-    animation: iso-bob 3s ease-in-out 3;
+  .spec-wrench {
+    --gesture: spec-move;
+    --pose: rotate(-37deg);
+    transform-origin: 32px 83px;
   }
 
-  .rf-spec[data-play="true"] .a-slide {
-    animation: iso-slide 3.6s var(--ease) 3;
+  .spec-van {
+    --gesture: spec-move;
+    --pose: translateX(-14px);
   }
 
-  .rf-spec:hover [class^="a-"] {
-    animation-iteration-count: infinite;
+  .spec-pin {
+    --gesture: spec-locate;
   }
 }
 
-@keyframes iso-drop {
-  0%,
-  12% {
-    transform: translateY(-26px);
+@keyframes spec-move {
+  36% {
+    transform: var(--pose);
+  }
+}
+
+@keyframes spec-draw {
+  32%, 46% {
+    stroke-dashoffset: 1;
+  }
+}
+
+@keyframes spec-locate {
+  35%, 50% {
+    transform: translateY(-15px);
     opacity: 0;
   }
-  45%,
-  100% {
-    transform: none;
+  82% {
+    transform: translateY(0);
     opacity: 1;
-  }
-}
-
-@keyframes iso-blink {
-  0%,
-  100% {
-    opacity: 0.28;
-  }
-  50% {
-    opacity: 0.06;
-  }
-}
-
-@keyframes iso-bob {
-  0%,
-  100% {
-    transform: none;
-  }
-  50% {
-    transform: translateY(-7px);
-  }
-}
-
-@keyframes iso-flow {
-  to {
-    stroke-dashoffset: -12;
-  }
-}
-
-@keyframes iso-lift {
-  0%,
-  100% {
-    transform: none;
-  }
-  40%,
-  60% {
-    transform: translateY(-12px);
-  }
-}
-
-@keyframes iso-slide {
-  0%,
-  8% {
-    transform: none;
-  }
-  55%,
-  70% {
-    transform: translate(48.5px, 28px);
-  }
-  100% {
-    transform: none;
   }
 }
 

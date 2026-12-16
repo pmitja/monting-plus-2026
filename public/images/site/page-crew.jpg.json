@@ -1,7 +1,12 @@
 {
-  "generator": "fal-ai/flux-pro/v1.1-ultra",
-  "prompt": "A foreman and four fitters in plain orange coveralls and white hard hats standing on a steel grating platform high inside a large industrial plant structure, the foreman pointing at a beam connection while the others look, seen from behind and the side at a distance, steel columns and bracing all around, plain unmarked clothing, the left part of the frame is dark steel structure in shadow. Candid documentary photograph taken on a real industrial site, flat overcast daylight, muted desaturated colours, natural film grain, slightly imperfect framing, worn dirty workwear and scuffed hard hats, rusty steel with chalk and paint marks, nobody posing, nobody looking at the camera, plain unmarked steel with no lettering, no numbers, no signs, no text, no logos, no watermarks.",
+  "generator": "google/nano-banana-3/edit",
+  "prompt": "Wide view of a crew of five fitters in high-visibility jackets and harnesses on a high steel platform of a new plant structure, the foreman pointing at the next steel module hanging from a crane, the plant and landscape far below. Keep the left third of the frame darker and calmer (steel in shadow or sky) so white headline text can sit on it. Use the attached photographs from our own construction sites only as reference for the real look of the work: the type of plants, steel structures, cranes, colours, workwear and lighting. Create a NEW photograph, not a copy. Powerful, high-impact professional industrial photography for a company website: strong composition, sense of huge scale and weight, dramatic but natural light, rich realistic colour (red and yellow cranes, blue and grey primed steel, fluorescent yellow and orange high-visibility workwear), crisp detail, shot on a full-frame camera. Workers wear hard hats, high-visibility jackets and fall-arrest harnesses, they are busy working, nobody poses or looks at the camera. Photorealistic, believable, not CGI, not over-processed. No text, no lettering, no company names, no logos on cranes, clothing or steel, no watermarks.",
+  "reference_photos": [
+    "ref-dotternhausen-5.jpg",
+    "ref-allmendingen-3.jpg",
+    "ref-dotternhausen-1.jpg"
+  ],
   "aspect_ratio": "21:9",
   "synthetic": true,
-  "note": "AI-generated stand-in, replace with own site photograph"
+  "note": "AI-generated from own site photographs as reference, replace with own site photograph"
 }

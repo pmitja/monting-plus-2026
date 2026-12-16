@@ -7,7 +7,7 @@ import type { PageHead } from "@/lib/content/types";
 import { companyName, copyright, sharedContact, tel, town, whatsapp } from "@/lib/content/shared";
 
 import { FaqAccordion, PlayOnView } from "./client";
-import { IsoIcon } from "./iso-icons";
+import { SpecIcon } from "./spec-icons";
 
 /*
  * Photographs under /images/site: ref-* are own site photographs, the rest
@@ -199,7 +199,7 @@ export function Specs({ copy }: { copy: SiteCopy }) {
               <h3>{row.title}</h3>
               <p>{row.text}</p>
               <div className="rf-spec__icon">
-                <IsoIcon name={row.icon} />
+                <SpecIcon name={row.icon} />
               </div>
             </div>
           ))}
